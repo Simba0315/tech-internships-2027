@@ -2,7 +2,7 @@
 
 Software engineering, AI and machine learning, data, cloud and DevOps, security, product and hardware internships at companies hiring now, for summer 2027 and earlier starts.
 
-**6,359 open right now · updated 2026-12-04.** The list below shows the 300 newest. Jobs come from
+**6,348 open right now · updated 2026-12-04.** The list below shows the 300 newest. Jobs come from
 [Jobs Every Hour](https://jobseveryhour.com/internships/), which reads employers' own career pages every hour and drops a job as soon as the employer closes it,
 so you do not apply to stale copies. Each link opens the job's page with the employer's own apply button.
 
@@ -10,11 +10,19 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 
 | Company | Role | Location | Pay | Posted |
 | --- | --- | --- | --- | --- |
+| **Texas Instruments** | [Analog IC Design Engineering Intern m/f/d](https://jobseveryhour.com/job/analog-ic-design-engineering-intern-m-f-d-texas-instruments-3/) | Freising, Bayern, Germany | — | 2026-12-04 |
+| **Lactalis USA** | [Engineering Intern](https://jobseveryhour.com/job/engineering-intern-select-division-career-page/) | NAMPA, ID, USA | — | 2026-12-04 |
+| **Vierbicher Associates** | [Engineering Intern](https://jobseveryhour.com/job/engineering-intern-vierbicher-associates/) | Madison, WI, USA | — | 2026-12-03 |
 | **RETTEW** | [IT Technician - Summer 2027 Internship](https://jobseveryhour.com/job/it-technician-summer-2027-internship-rettew/) | Lancaster, PA, USA | $18 - $20 an hour | 2026-12-03 |
+| **Sunday** | [Robotics Systems Engineering Intern - Spring 2027](https://jobseveryhour.com/job/robotics-systems-engineering-intern-spring-2027-sunday/) | Redwood City, CA | $35 an hour | 2026-12-04 |
 | **Antares** | [Nuclear Engineering Intern (MS/PhD) - Summer 2027](https://jobseveryhour.com/job/nuclear-engineering-intern-ms-phd-summer-2027-antares/) | Los Angeles | $45 - $48 an hour | 2026-12-04 |
+| **Impulse Space** | [Manufacturing Engineering Intern (Spring 2027)](https://jobseveryhour.com/job/manufacturing-engineering-intern-spring-2027-impulse-space/) | Redondo Beach, California | $30 an hour |  |
+| **SafetyWing** | [Strategy & Operations Intern, SafetyWing Startups](https://jobseveryhour.com/job/strategy-operations-intern-safetywing-startups-safetywing/) | Remote | — |  |
 | **The Alexander** | [Associate Commercial Data Science Intern](https://jobseveryhour.com/job/associate-commercial-data-science-intern-the-alexander/) | New York, NY, USA | $30 an hour | 2026-12-03 |
+| **Aptura** | [AI Operations Intern](https://jobseveryhour.com/job/ai-operations-intern-aptura/) | London | — | 2026-12-03 |
 | **American Housing** | [Construction Management Internship (Spring & Summer 2027)](https://jobseveryhour.com/job/construction-management-internship-spring-summer-2027-american-housing/) | Austin | — | 2026-12-03 |
 | **Metron** | [Technical Summer Internship - Electrical Engineering & Applied Computing](https://jobseveryhour.com/job/technical-summer-internship-electrical-engineering-applied-c-metron/) | Portland, OR | — | 2026-12-03 |
+| **Bliro** | [Internship - AI Operations & Automation (m/f/d)](https://jobseveryhour.com/job/internship-ai-operations-automation-m-f-d-bliro/) | Munich Office | — | 2026-12-03 |
 | **Mill** | [Data Infrastructure Intern, Spring 2027](https://jobseveryhour.com/job/data-infrastructure-intern-spring-2027-mill/) | San Bruno, California | — | 2026-12-03 |
 | **Harmattan Ai** | [Machine Learning Engineer Intern - Agentic Drones](https://jobseveryhour.com/job/machine-learning-engineer-intern-agentic-drones-harmattan-ai/) | Paris | — | 2026-12-03 |
 | **Sonatype** | [Software Engineer Intern - 2027 Summer](https://jobseveryhour.com/job/software-engineer-intern-2027-summer-sonatype/) | Atlanta, GA - Hybrid | — | 2026-12-03 |
@@ -22,7 +30,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Podium Automation** | [Software Engineer Intern (Summer 2027)](https://jobseveryhour.com/job/software-engineer-intern-summer-2027-podium-automation/) | New York City | — | 2026-12-03 |
 | **Podium Automation** | [Electrical Engineer Intern (Summer 2027)](https://jobseveryhour.com/job/electrical-engineer-intern-summer-2027-podium-automation/) | New York City | $30 - $35 an hour | 2026-12-03 |
 | **Harmattan Ai** | [Computer Vision Intern - Obstacle Avoidance](https://jobseveryhour.com/job/computer-vision-intern-obstacle-avoidance-harmattan-ai/) | Paris | — | 2026-12-03 |
-| **TraceLink, Inc** | [Sofware Engineer Intern](https://jobseveryhour.com/job/sofware-engineer-intern-tracelink-inc-2/) | APAC - India - Pune | — | 2026-12-03 |
 | **Motional** | [Machine Learning Intern, Perception (End-to-end)](https://jobseveryhour.com/job/machine-learning-intern-perception-end-to-end-motional/) | Singapore, Central, Singapore | — | 2026-12-03 |
 | **Dewberry** | [GIS Analyst Intern](https://jobseveryhour.com/job/gis-analyst-intern-dewberry/) | Tampa, FL, US | — | 2026-12-03 |
 | **Waters** | [IT Intern - Project Analyst](https://jobseveryhour.com/job/it-intern-project-analyst-waters/) | United States | — | 2026-12-03 |
@@ -61,7 +68,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Alma** | [Product & AI Operations Intern](https://jobseveryhour.com/job/product-ai-operations-intern-alma/) | Paris | — | 2026-12-02 |
 | **Minitab** | [DevOps Software Engineering Intern](https://jobseveryhour.com/job/devops-software-engineering-intern-minitab/) | State College, Pennsylvania, United States | — | 2026-12-02 |
 | **Rivet** | [Intern, Hardware Engineering (Summer 2027)](https://jobseveryhour.com/job/intern-hardware-engineering-summer-2027-rivet/) | San Jose, CA | $3,600 a month | 2026-12-02 |
-| **TraceLink, Inc** | [Sofware Engineer Intern](https://jobseveryhour.com/job/sofware-engineer-intern-tracelink-inc/) | APAC - India - Pune | — | 2026-12-02 |
 | **Graphcore** | [Cloud Software Engineering Intern](https://jobseveryhour.com/job/cloud-software-engineering-intern-graphcore/) | Gdańsk, Pomeranian Voivodeship, Poland | — | 2026-12-02 |
 | **General Dynamics Mission Systems** | [IT Project Management Intern](https://jobseveryhour.com/job/it-project-management-intern-general-dynamics-mission-systems/) | Scottsdale, AZ, US | — | 2026-12-02 |
 | **General Dynamics Mission Systems** | [Engineering Intern](https://jobseveryhour.com/job/engineering-intern-general-dynamics-mission-systems/) | — | $26 - $29.25 an hour | 2026-12-02 |
@@ -304,12 +310,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **IFF** | [Scent QC Intern](https://jobseveryhour.com/job/scent-qc-intern-iff/) | Chin Bee, Singapore | — | 2026-11-27 |
 | **IFF** | [Scent QC Intern](https://jobseveryhour.com/job/scent-qc-intern-iff-2/) | Chin Bee, Singapore | — | 2026-11-27 |
 | **Micron Technology** | [Intern – Process Engineering Technician (CVD)](https://jobseveryhour.com/job/intern-process-engineering-technician-cvd-micron-technology/) | Fab 10N/X, Singapore | — | 2026-11-27 |
-| **Micron Technology** | [Intern - Fab Support Tool Technician](https://jobseveryhour.com/job/intern-fab-support-tool-technician-micron-technology/) | Fab 10N/X, Singapore | — | 2026-11-27 |
-| **Micron Technology** | [Intern - Probe Equipment Technician](https://jobseveryhour.com/job/intern-probe-equipment-technician-micron-technology/) | Fab 10N/X, Singapore | — | 2026-11-27 |
-| **Micron Technology** | [Intern - Equipment Technician](https://jobseveryhour.com/job/intern-equipment-technician-micron-technology/) | Fab 10N/X, Singapore | — | 2026-11-27 |
-| **Micron Technology** | [Intern - FAC Mechanical](https://jobseveryhour.com/job/intern-fac-mechanical-micron-technology/) | Fab 10W, Singapore | — | 2026-11-27 |
-| **Micron Technology** | [Intern - Probe Equipment Technician](https://jobseveryhour.com/job/intern-probe-equipment-technician-micron-technology-2/) | Fab 10N/X, Singapore | — | 2026-11-27 |
-| **Micron Technology** | [Intern - Manufacturing CVD Technician](https://jobseveryhour.com/job/intern-manufacturing-cvd-technician-micron-technology/) | Fab 10N/X, Singapore | — | 2026-11-27 |
 
 ## More
 
