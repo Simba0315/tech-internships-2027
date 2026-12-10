@@ -2,7 +2,7 @@
 
 Software engineering, AI and machine learning, data, cloud and DevOps, security, product and hardware internships at companies hiring now, for summer 2027 and earlier starts.
 
-**6,325 open right now · updated 2026-12-10.** The list below shows the 300 newest. Jobs come from
+**6,288 open right now · updated 2026-12-10.** The list below shows the 300 newest. Jobs come from
 [Jobs Every Hour](https://jobseveryhour.com/internships/), which reads employers' own career pages every hour and drops a job as soon as the employer closes it,
 so you do not apply to stale copies. Each link opens the job's page with the employer's own apply button.
 
@@ -10,21 +10,57 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 
 | Company | Role | Location | Pay | Posted |
 | --- | --- | --- | --- | --- |
+| **Hermeus** | [Avionics Manufacturing Engineering Intern - Spring 2027](https://jobseveryhour.com/job/avionics-manufacturing-engineering-intern-spring-2027-hermeus/) | Atlanta, GA | $30 - $35 an hour | 2026-12-10 |
+| **Bohler** | [Civil Engineering Intern - Land Development, Summer 2027](https://jobseveryhour.com/job/civil-engineering-intern-land-development-summer-2027-bohler-12/) | Washington, United States | $24 - $28 an hour | 2026-12-10 |
+| **North Atlantic Industries** | [Intern - Electrical Design Engineer (Summer 2027)](https://jobseveryhour.com/job/intern-electrical-design-engineer-summer-2027-north-atlantic-industries/) | Bohemia, NY, USA | $18 - $27 an hour | 2026-12-09 |
+| **Flatiron Construction** | [Construction Engineering Intern](https://jobseveryhour.com/job/construction-engineering-intern-flatiron-construction/) | Portland, ME, US | $24 an hour | 2026-12-10 |
+| **Capital One** | [Intern, Data Analytics Engineering - Summer 2027](https://jobseveryhour.com/job/intern-data-analytics-engineering-summer-2027-capital-one/) | Toronto, ON | — | 2026-12-10 |
+| **Capital One** | [Intern, Data Scientist - Summer 2027](https://jobseveryhour.com/job/intern-data-scientist-summer-2027-capital-one/) | Toronto, ON | — | 2026-12-10 |
+| **Control Risks** | [Control Risks Summer 2027 Consulting Internship Programme - Applications Open](https://jobseveryhour.com/job/control-risks-summer-2027-consulting-internship-programme-ap-control-risks/) | London, England, United Kingdom | — | 2026-12-10 |
+| **OpusClip** | [Chief of Staff Intern](https://jobseveryhour.com/job/chief-of-staff-intern-opusclip/) | Mountain View | $25 - $28 an hour | 2026-12-09 |
+| **Global Data Systems** | [IT Support INTERNSHIP - SPRING 2027](https://jobseveryhour.com/job/it-support-internship-spring-2027-global-data-systems/) | Lafayette, LA, USA | — | 2026-12-09 |
+| **U.M.C** | [Engineering Intern (Summer 2027)](https://jobseveryhour.com/job/engineering-intern-summer-2027-u-m-c/) | Monticello, MN, USA | $20 - $25 an hour | 2026-12-09 |
 | **Lucid Motors** | [Intern, IT Salesforce Engineering, Summer 2027](https://jobseveryhour.com/job/intern-it-salesforce-engineering-summer-2027-lucid-motors/) | Newark, CA | — | 2026-12-09 |
 | **Lightmatter** | [Laser Development Intern – Summer 2027](https://jobseveryhour.com/job/laser-development-intern-summer-2027-lightmatter/) | Mountain View, CA | $60 - $67 an hour | 2026-12-09 |
 | **Waymo** | [2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation](https://jobseveryhour.com/job/2027-summer-intern-bs-infrastructure-software-engineer-simul-waymo/) | Mountain View, California, United States | $60 an hour | 2026-12-09 |
+| **Atlanta Habitat for Humanity** | [Construction Administration Intern](https://jobseveryhour.com/job/construction-administration-intern-atlanta-habitat-for-humanity/) | Atlanta, GA, USA | — | 2026-12-09 |
 | **Businessolver** | [Product Manager Internship, Accounting Majors (Remote)](https://jobseveryhour.com/job/product-manager-internship-accounting-majors-remote-businessolver/) | Remote - United States | $23.40 an hour | 2026-12-09 |
+| **Cowboyspace** | [Intern, Software Engineering, 2027](https://jobseveryhour.com/job/intern-software-engineering-2027-cowboyspace/) | San Carlos, California | — | 2026-12-09 |
 | **Bayesianhealth** | [Data Science Intern](https://jobseveryhour.com/job/data-science-intern-bayesianhealth/) | Remote | $30 an hour | 2026-12-09 |
 | **Cerebras** | [SI/PI Intern](https://jobseveryhour.com/job/si-pi-intern-cerebras/) | Sunnyvale, CA | — | 2026-12-09 |
 | **Cerebras** | [System Engineer Intern](https://jobseveryhour.com/job/system-engineer-intern-cerebras/) | Sunnyvale, CA | — | 2026-12-09 |
+| **Blackpoint Cyber** | [MDR Analyst Skillbridge Intern (Active Duty Military only)](https://jobseveryhour.com/job/mdr-analyst-skillbridge-intern-active-duty-military-only-blackpoint-cyber/) | Remote - United States | — | 2026-12-09 |
+| **Persona AI** | [Intern, Reinforcement Learning Engineer](https://jobseveryhour.com/job/intern-reinforcement-learning-engineer-persona-ai/) | Pensacola, FL | — | 2026-12-09 |
+| **Persona AI** | [Intern, Electrical Engineer](https://jobseveryhour.com/job/intern-electrical-engineer-persona-ai/) | Pensacola, FL or Houston, TX | — | 2026-12-09 |
+| **Persona AI** | [Intern, Mechanical Engineer](https://jobseveryhour.com/job/intern-mechanical-engineer-persona-ai/) | Pensacola, FL or Houston, TX | — | 2026-12-09 |
+| **Persona AI** | [Intern, Machine Learning Engineer](https://jobseveryhour.com/job/intern-machine-learning-engineer-persona-ai/) | Houston, TX | — | 2026-12-09 |
+| **Persona AI** | [Intern, Perception Engineer](https://jobseveryhour.com/job/intern-perception-engineer-persona-ai/) | Pensacola, FL or Houston, TX | — | 2026-12-09 |
+| **Plaud** | [Applied AI Engineer Intern SG](https://jobseveryhour.com/job/applied-ai-engineer-intern-sg-plaud/) | Singapore | — | 2026-12-09 |
+| **ENGEO** | [Geotechnical Engineering Intern](https://jobseveryhour.com/job/geotechnical-engineering-intern-engeo-3/) | Rocklin, CA, USA | $20 - $25 an hour | 2026-12-08 |
+| **ENGEO** | [Geotechnical Engineering Intern](https://jobseveryhour.com/job/geotechnical-engineering-intern-engeo-4/) | San Jose, CA, USA | $20 - $25 an hour | 2026-12-08 |
+| **General Dynamics Mission Systems** | [Software Engineering Intern](https://jobseveryhour.com/job/software-engineering-intern-general-dynamics-mission-systems-3/) | Dedham, MA, US | $27.50 an hour | 2026-12-09 |
+| **General Dynamics Mission Systems** | [Software Intern Engineer for Crypto and Cross Domain Solutions](https://jobseveryhour.com/job/software-intern-engineer-for-crypto-and-cross-domain-solutio-general-dynamics-mission-systems/) | Scottsdale, AZ, US | — | 2026-12-09 |
+| **General Dynamics Mission Systems** | [Test Automation Engineering Intern](https://jobseveryhour.com/job/test-automation-engineering-intern-general-dynamics-mission-systems/) | Scottsdale, AZ, US | — | 2026-12-09 |
+| **SCS Engineers** | [Civil or Environmental Engineering Intern](https://jobseveryhour.com/job/civil-or-environmental-engineering-intern-scs-engineers-5/) | West Des Moines, IA, US | $21 - $24 an hour | 2026-12-09 |
+| **Stifel** | [Data Analyst Intern - Summer 2027](https://jobseveryhour.com/job/data-analyst-intern-summer-2027-stifel/) | Saint Louis, MO, US | — | 2026-12-09 |
 | **Base Power** | [Quantitative Developer Intern](https://jobseveryhour.com/job/quantitative-developer-intern-base-power/) | Austin, TX | — | 2026-12-09 |
 | **Base Power** | [Software Engineering Intern](https://jobseveryhour.com/job/software-engineering-intern-base-power/) | Austin, TX | — | 2026-12-09 |
 | **Base Power** | [Embedded Software Engineering Intern](https://jobseveryhour.com/job/embedded-software-engineering-intern-base-power/) | Austin, TX | — | 2026-12-09 |
+| **NTH Consultants** | [Part-Time Civil Engineering Intern](https://jobseveryhour.com/job/part-time-civil-engineering-intern-nth-consultants/) | Northville, MI, USA | — | 2026-12-08 |
 | **Varda Space Industries** | [Structures Engineering Internship - Spring 2027](https://jobseveryhour.com/job/structures-engineering-internship-spring-2027-varda-space-industries-2/) | El Segundo, California, United States | $33 an hour | 2026-12-08 |
 | **Samsung Research America Internship** | [2027 Summer Intern, ML Research Engineer (AI Agent Security)](https://jobseveryhour.com/job/2027-summer-intern-ml-research-engineer-ai-agent-security-samsung-research-america-internship/) | 665 Clyde Avenue, Mountain View, CA, USA | $44 - $63 an hour | 2026-12-08 |
+| **RS&H** | [Civil Engineering Intern (Highway) - Summer 2027](https://jobseveryhour.com/job/civil-engineering-intern-highway-summer-2027-rs-h-2/) | Miami, FL, US; Fort Lauderdale, FL, US | — | 2026-12-09 |
+| **IDEMIA** | [Full Stack Software Engineering Internship](https://jobseveryhour.com/job/full-stack-software-engineering-internship-idemia-2/) | Eden Prairie, MN, US | $25 an hour | 2026-12-09 |
+| **Flatiron Construction** | [Field Engineer Intern](https://jobseveryhour.com/job/field-engineer-intern-flatiron-construction-20/) | Virginia Beach | $24 an hour | 2026-12-09 |
+| **IDEMIA** | [Software Engineering Internship - Enrollment and Credentialing Services](https://jobseveryhour.com/job/software-engineering-internship-enrollment-and-credentialing-idemia-2/) | Reston, VA, US | $25 an hour | 2026-12-09 |
 | **Vital Chemicals** | [Technical Project Management Intern](https://jobseveryhour.com/job/construction-project-management-intern-vital-chemicals/) | Bowling Green, Ohio, United States | — | 2026-12-09 |
 | **Javelin Global Commodities** | [Summer Intern: Software Engineering](https://jobseveryhour.com/job/summer-intern-software-engineering-javelin-global-commodities-2/) | London, England, United Kingdom | — | 2026-12-09 |
 | **TruSummit Solutions** | [Business & Technology Consulting Internship](https://jobseveryhour.com/job/business-technology-consulting-internship-trusummit-solutions/) | Remote | $20 - $22 an hour | 2026-12-09 |
+| **Zotec Partners** | [Information Security Intern](https://jobseveryhour.com/job/information-security-intern-zotec-partners/) | Carmel, IN | — | 2026-12-09 |
+| **SpaceWorks Enterprises** | [Aerospace Engineering Intern - Summer 2027](https://jobseveryhour.com/job/aerospace-engineering-intern-summer-2027-spaceworks-enterprises/) | Atlanta, Georgia, United States | — | 2026-12-09 |
+| **Lux Aeterna** | [Summer Internship - Electrical Engineer](https://jobseveryhour.com/job/summer-internship-electrical-engineer-lux-aeterna/) | Denver, CO | — | 2026-12-09 |
+| **Tranter** | [Application Engineering Internship, Estágio em Engenharia de Aplicação](https://jobseveryhour.com/job/application-engineering-internship-est-gio-em-engenharia-de-tranter/) | Cotia, SP, Brazil | — | 2026-12-09 |
+| **RS&H** | [Sustainability Consultant Intern](https://jobseveryhour.com/job/sustainability-consultant-intern-rs-h/) | Raleigh, NC, US | — | 2026-12-09 |
 | **Lucid Motors** | [Supply Chain Intern - Business Operations, Summer 2027](https://jobseveryhour.com/job/supply-chain-intern-business-operations-summer-2027-lucid-motors/) | Southfield, MI | — | 2026-12-08 |
 | **Lucid Motors** | [Intern, Supplier Industrialization Engineer, Summer 2027](https://jobseveryhour.com/job/intern-supplier-industrialization-engineer-summer-2027-lucid-motors/) | Southfield, MI | — | 2026-12-08 |
 | **Skydio** | [Hardware Test and Reliability Intern - Summer 2027](https://jobseveryhour.com/job/hardware-test-and-reliability-intern-summer-2027-skydio/) | San Mateo, California, United States | $47 an hour | 2026-12-08 |
@@ -32,6 +68,8 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Planet** | [Intern, Spacecraft Systems Engineering](https://jobseveryhour.com/job/intern-spacecraft-systems-engineering-planet/) | San Francisco, CA | — | 2026-12-08 |
 | **Ambiq Micro, Inc.** | [Physical Design Summer Intern](https://jobseveryhour.com/job/physical-design-summer-intern-ambiq-micro-inc/) | Austin, Texas, United States | — | 2026-12-08 |
 | **Langan Engineering & Environmental Services** | [Intern/Co-op – Site/Civil Engineering (Summer 2027)](https://jobseveryhour.com/job/intern-co-op-site-civil-engineering-summer-2027-langan-engineering-environmental-services-34/) | Detroit, MI | — | 2026-12-08 |
+| **Lockwood Andrews & Newnam** | [Intern, Stormwater (Summer 2027)](https://jobseveryhour.com/job/intern-stormwater-summer-2027-lockwood-andrews-newnam-2/) | San Antonio, TX, USA | — | 2026-12-08 |
+| **Lockwood Andrews & Newnam** | [Intern, Water Infrastructure (Summer 2027)](https://jobseveryhour.com/job/intern-water-infrastructure-summer-2027-lockwood-andrews-newnam/) | Frisco, TX, USA | — | 2026-12-08 |
 | **Burgess & Niple** | [Bridge Design Civil Engineer Co-Op](https://jobseveryhour.com/job/bridge-design-civil-engineer-co-op-burgess-niple/) | Indianapolis, IN | — | 2026-12-08 |
 | **Morrison-Maierle** | [Fire Protection Design Internship](https://jobseveryhour.com/job/fire-protection-design-internship-morrison-maierle/) | Bend, OR | $25 - $28 an hour | 2026-12-08 |
 | **Mercury** | [Software Engineering Intern - Summer 2027](https://jobseveryhour.com/job/software-engineering-intern-summer-2027-mercury/) | New York, NY or San Francisco, CA | $55 an hour | 2026-12-08 |
@@ -56,23 +94,24 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Keyrock** | [DeFi Quant Trader Intern (Digital Assets Market Making) - Brussels](https://jobseveryhour.com/job/defi-quant-trader-intern-digital-assets-market-making-brusse-keyrock/) | London | — | 2026-12-08 |
 | **Harmattan AI** | [Manufacturing Operations Intern](https://jobseveryhour.com/job/manufacturing-operations-intern-harmattan-ai/) | Paris | — | 2026-12-08 |
 | **Creative Clicks B.V.** | [AI Operations Intern](https://jobseveryhour.com/job/ai-operations-intern-creative-clicks-b-v/) | Amsterdam, Noord-Holland, Netherlands | — | 2026-12-08 |
-| **CommerceIQ** | [Product Operations Analyst - Intern](https://jobseveryhour.com/job/product-operations-analyst-intern-commerceiq/) | Bengaluru, Karnataka, India | — | 2026-12-08 |
 | **Bybit** | [Test Development Engineer Intern / 测试实习生](https://jobseveryhour.com/job/test-development-engineer-intern-bybit/) | Hong Kong SAR | — | 2026-12-08 |
 | **Harmattan AI** | [Geospatial Mapping Engineer Intern](https://jobseveryhour.com/job/geospatial-mapping-engineer-intern-harmattan-ai/) | Lausanne | — | 2026-12-08 |
 | **Scopely** | [Intern - QA Engineer - Royal Lounge Casino](https://jobseveryhour.com/job/intern-qa-engineer-royal-lounge-casino-scopely-2/) | IN - Bangalore, India | — | 2026-12-08 |
+| **General Dynamics Mission Systems** | [Data Engineering and Analytics Intern](https://jobseveryhour.com/job/data-engineering-and-analytics-intern-general-dynamics-mission-systems/) | Scottsdale, AZ, US | — | 2026-12-08 |
 | **Kentucky Farm Bureau Mutual Insurance** | [Application Programmer Analyst Intern](https://jobseveryhour.com/job/application-programmer-analyst-intern-kentucky-farm-bureau-mutual-insurance/) | Louisville, KY, US | $22 an hour | 2026-12-08 |
+| **General Dynamics Mission Systems** | [ServiceNow SRE Engineer Intern](https://jobseveryhour.com/job/servicenow-sre-engineer-intern-general-dynamics-mission-systems/) | Dedham, MA, US | — | 2026-12-08 |
+| **General Dynamics Mission Systems** | [Engineering Intern](https://jobseveryhour.com/job/engineering-intern-general-dynamics-mission-systems-2/) | Pittsfield, MA, US | $26 - $29.25 an hour | 2026-12-08 |
 | **Qube Research & Technologies** | [2027 – Internship, Data Scientist](https://jobseveryhour.com/job/2027-internship-data-scientist-qube-research-technologies/) | Hong Kong, Singapore | — | 2026-12-07 |
-| **Qube Research & Technologies** | [2027 – Internship, Quantitative Research (NLP/Deep Learning)](https://jobseveryhour.com/job/2027-internship-quantitative-research-nlp-deep-learning-qube-research-technologies/) | Hong Kong, Singapore | — | 2026-12-07 |
 | **Killam Companies** | [Downtown Events & Economic Development Intern](https://jobseveryhour.com/job/downtown-events-economic-development-intern-killam-companies/) | Laredo, TX, USA | — | 2026-12-07 |
 | **Primera Engineers** | [Electrical Engineering Intern](https://jobseveryhour.com/job/electrical-engineering-intern-primera-engineers/) | Chicago, IL, USA | — | 2026-12-07 |
 | **Primera Engineers** | [Structural Engineering Intern (Utilities)](https://jobseveryhour.com/job/structural-engineering-intern-utilities-primera-engineers/) | Lisle, IL, USA | — | 2026-12-07 |
 | **Primera Engineers** | [Bridges/Structural Engineering Intern](https://jobseveryhour.com/job/bridges-structural-engineering-intern-primera-engineers/) | Chicago, IL, USA | — | 2026-12-07 |
 | **Primera Engineers** | [Electrical Engineering Intern (Buildings)](https://jobseveryhour.com/job/electrical-engineering-intern-buildings-primera-engineers/) | Chicago, IL, USA | — | 2026-12-07 |
 | **RS&H** | [Civil Engineering Intern (Roadway) - Summer 2027](https://jobseveryhour.com/job/civil-engineering-intern-roadway-summer-2027-rs-h/) | Denver, CO, US | $24 - $27 an hour | 2026-12-08 |
+| **RS&H** | [Electrical Engineering Intern (Aviation) - Summer 2027](https://jobseveryhour.com/job/electrical-engineering-intern-aviation-summer-2027-rs-h/) | Atlanta, GA, US | — | 2026-12-08 |
 | **RS&H** | [Civil Engineering Intern (Highway) - Summer 2027](https://jobseveryhour.com/job/civil-engineering-intern-highway-summer-2027-rs-h/) | El Paso, TX, US | — | 2026-12-08 |
 | **RS&H** | [Civil Engineering Intern (Airfields) - Year-Round 2027](https://jobseveryhour.com/job/civil-engineering-intern-airfields-year-round-2027-rs-h/) | Los Angeles, CA, US | $25 - $29 an hour | 2026-12-08 |
 | **RS&H** | [Traffic Engineering Intern - Summer 2027](https://jobseveryhour.com/job/traffic-engineering-intern-summer-2027-rs-h-2/) | Fort Lauderdale, FL, US | — | 2026-12-08 |
-| **RS&H** | [Civil Engineering Intern (Highway) - Summer 2027](https://jobseveryhour.com/job/civil-engineering-intern-highway-summer-2027-rs-h-2/) | Miami, FL, US; Fort Lauderdale, FL, US | — | 2026-12-08 |
 | **RS&H** | [Civil Engineering Intern (Aviation) - Summer 2027](https://jobseveryhour.com/job/civil-engineering-intern-aviation-summer-2027-rs-h-3/) | Lafayette, LA, US | — | 2026-12-08 |
 | **RS&H** | [Civil Engineering Intern (Highway) - Summer 2027](https://jobseveryhour.com/job/civil-engineering-intern-highway-summer-2027-rs-h-3/) | San Antonio, TX, US | — | 2026-12-08 |
 | **RS&H** | [Civil Engineering Intern (Airfields) - Summer 2027](https://jobseveryhour.com/job/civil-engineering-intern-airfields-summer-2027-rs-h-2/) | Duluth, MN, US | $20 - $25 an hour | 2026-12-08 |
@@ -89,14 +128,14 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **General Dynamics Ordnance & Tactical Systems** | [Intern, Technical Support (Tool & Design)](https://jobseveryhour.com/job/intern-technical-support-tool-design-general-dynamics-ordnance-tactical-systems/) | Lincoln, NE, US | — | 2026-12-08 |
 | **General Dynamics Ordnance & Tactical Systems** | [Intern, Technical Support (NDT Technician)](https://jobseveryhour.com/job/intern-technical-support-ndt-technician-general-dynamics-ordnance-tactical-systems/) | Lincoln, NE, US | — | 2026-12-08 |
 | **McKenney's** | [Spring 2027 Commissioning Co-op](https://jobseveryhour.com/job/spring-2027-commissioning-co-op-mckenney-s/) | Atlanta, GA | — |  |
-| **Uniphore** | [Full Stack AI Engineer (Internship)](https://jobseveryhour.com/job/full-stack-ai-engineer-internship-uniphore/) | India - Bangalore | — | 2026-12-08 |
 | **National Parks Conservation Association** | [West Virginia Wildlife Intern](https://jobseveryhour.com/job/west-virginia-wildlife-intern-national-parks-conservation-association/) | Charleston, West Virginia, United States · Remote | $18 - $26 an hour |  |
 | **Commonwealth Trading Partners** | [Defense & Security Technology Intern](https://jobseveryhour.com/job/defense-security-technology-intern-commonwealth-trading-partners/) | United States | $20 an hour | 2026-12-08 |
+| **Key Capture Energy** | [Development Engineering Intern](https://jobseveryhour.com/job/development-engineering-intern-key-capture-energy/) | Remote | — | 2026-12-08 |
+| **Flatiron Construction** | [Field Engineer Intern](https://jobseveryhour.com/job/field-engineer-intern-flatiron-construction-29/) | Springfield, VA, US | — | 2026-12-08 |
 | **G2** | [AI Engineering Intern](https://jobseveryhour.com/job/ai-engineering-intern-g2/) | Chicago, IL · Remote | $24 an hour | 2026-12-07 |
 | **Mayo Clinic** | [Undergraduate Engineering Intern - Mechanical Design](https://jobseveryhour.com/job/undergraduate-engineering-intern-mechanical-design-mayo-clinic/) | Rochester, MN, United States | — | 2026-12-07 |
 | **Parspec** | [Application Engineer Intern](https://jobseveryhour.com/job/application-engineer-intern-parspec/) | Hybrid - San Mateo, California | — | 2026-12-07 |
 | **iCapital** | [Platform Infrastructure - Summer 2027 Intern](https://jobseveryhour.com/job/platform-infrastructure-summer-2027-intern-icapital/) | New York, New York, United States | $55 an hour | 2026-12-07 |
-| **Atlanta Habitat for Humanity** | [Construction Administration Intern](https://jobseveryhour.com/job/construction-administration-intern-atlanta-habitat-for-humanity/) | Atlanta, GA, USA | — | 2026-12-07 |
 | **iCapital** | [Quality Assurance - Summer 2027 Intern](https://jobseveryhour.com/job/quality-assurance-summer-2027-intern-icapital/) | New York, New York, United States | $55 an hour | 2026-12-07 |
 | **Heartflow** | [Software Development Intern (Reporting and Visualization), Summer 2027](https://jobseveryhour.com/job/software-development-intern-reporting-and-visualization-summ-heartflow/) | San Francisco, California | $45 - $60 an hour | 2026-12-07 |
 | **CodeRabbit** | [Software Engineer - Intern](https://jobseveryhour.com/job/software-engineer-intern-coderabbit-2/) | San Francisco | $45 - $55 an hour | 2026-12-07 |
@@ -107,9 +146,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **iCapital** | [Data Governance, Engineering and Analytics - Summer 2027 Intern](https://jobseveryhour.com/job/data-governance-engineering-and-analytics-summer-2027-intern-icapital/) | New York, New York, United States | $55 an hour | 2026-12-07 |
 | **Heartflow** | [Information Security Analyst Intern (Summer 2027)](https://jobseveryhour.com/job/information-security-analyst-intern-summer-2027-heartflow/) | San Francisco, California | $45 - $60 an hour | 2026-12-07 |
 | **Morrison-Maierle** | [Civil Engineer Internship](https://jobseveryhour.com/job/civil-engineer-internship-morrison-maierle-11/) | Billings, MT | $25 - $30 an hour | 2026-12-07 |
-| **Doctolib** | [AI Engineer intern (x/f/m) - Milano](https://jobseveryhour.com/job/ai-engineer-intern-x-f-m-milano-doctolib/) | Milan | — | 2026-12-07 |
-| **Doctolib** | [AI Engineer intern (x/f/m) - Berlin](https://jobseveryhour.com/job/ai-engineer-intern-x-f-m-berlin-doctolib/) | Berlin | — | 2026-12-07 |
-| **Doctolib** | [AI Engineer Intern (x/f/m) - Nantes](https://jobseveryhour.com/job/ai-engineer-intern-x-f-m-nantes-doctolib/) | Nantes | — | 2026-12-07 |
 | **Bybit** | [Backend and AI Agent Development Intern / 后端及AI Agent 开发实习生](https://jobseveryhour.com/job/backend-and-ai-agent-development-intern-ai-agent-bybit/) | Hong Kong SAR | — | 2026-12-07 |
 | **DiDi Global** | [Project Management & Operations Intern](https://jobseveryhour.com/job/project-management-operations-intern-didi-global/) | Sao Paulo, SP, BR | — | 2026-12-07 |
 | **EMCOR Government Services** | [Project Manager Co-op - Summer 2027, Columbus](https://jobseveryhour.com/job/project-manager-co-op-summer-2027-columbus-emcor-government-services/) | Columbus, OH, US | — | 2026-12-07 |
@@ -161,10 +197,7 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Shive Hattery** | [Internship - Civil Engineering](https://jobseveryhour.com/job/internship-civil-engineering-shive-hattery/) | Bettendorf, IA, USA | — | 2026-12-04 |
 | **Shive Hattery** | [Internship - Structural Engineering](https://jobseveryhour.com/job/internship-structural-engineering-shive-hattery/) | Iowa City, IA, USA | — | 2026-12-04 |
 | **Shive Hattery** | [Internship - Electrical Engineering](https://jobseveryhour.com/job/internship-electrical-engineering-shive-hattery/) | West Des Moines, IA, USA | — | 2026-12-04 |
-| **Shive Hattery** | [Internship - Mechanical Engineering](https://jobseveryhour.com/job/internship-mechanical-engineering-shive-hattery/) | West Des Moines, IA, USA | — | 2026-12-04 |
 | **Shive Hattery** | [Internship - Civil Engineering](https://jobseveryhour.com/job/internship-civil-engineering-shive-hattery-2/) | Ralston, NE, USA | — | 2026-12-04 |
-| **Shive Hattery** | [Internship - Civil Engineering](https://jobseveryhour.com/job/internship-civil-engineering-shive-hattery-4/) | Iowa City, IA, USA | — | 2026-12-04 |
-| **Global Data Systems** | [IT Support INTERNSHIP - SPRING 2027](https://jobseveryhour.com/job/it-support-internship-spring-2027-global-data-systems/) | Lafayette, LA, USA | — | 2026-12-04 |
 | **Litmus** | [Industrial Engineering Intern - Summer 2027](https://jobseveryhour.com/job/industrial-engineering-intern-summer-2027-litmus/) | Santa Clara, California | $28 an hour | 2026-12-04 |
 | **Rescale** | [Intern - Software Engineer, AI](https://jobseveryhour.com/job/intern-software-engineer-ai-rescale/) | Remote (United States) | — | 2026-12-04 |
 | **Tanium** | [Product Management Intern – Summer 2027](https://jobseveryhour.com/job/product-management-intern-summer-2027-tanium/) | Addison, TX (Hybrid); Bellevue, WA (Hybrid); Durham, NC (Hybrid); Walnut Creek, CA (Hybrid) | $45 - $60 an hour | 2026-12-04 |
@@ -177,7 +210,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Texas Instruments** | [Analog IC Design Engineering Intern m/f/d](https://jobseveryhour.com/job/analog-ic-design-engineering-intern-m-f-d-texas-instruments-3/) | Freising, Bayern, Germany | — | 2026-12-04 |
 | **Harmattan AI** | [Machine Learning Engineer Intern - Radar Processing](https://jobseveryhour.com/job/machine-learning-engineer-intern-radar-processing-harmattan-ai/) | Paris | — | 2026-12-04 |
 | **Lactalis USA** | [Engineering Intern](https://jobseveryhour.com/job/engineering-intern-select-division-career-page/) | NAMPA, ID, USA | — | 2026-12-04 |
-| **Kleinfelder** | [Water & Wastewater Engineering Intern](https://jobseveryhour.com/job/water-wastewater-engineering-intern-kleinfelder/) | New Providence, NJ, US | — | 2026-12-04 |
 | **Framatome North America** | [(Electrical Engineering) Intern - Univ/Co-Op Technical (Richland, WA)](https://jobseveryhour.com/job/electrical-engineering-intern-univ-co-op-technical-richland-framatome-north-america/) | Richland, WA, US | $27.10 - $35.50 an hour | 2026-12-04 |
 | **Electric Power Engineers** | [Cybersecurity Intern](https://jobseveryhour.com/job/cybersecurity-intern-electric-power-engineers/) | Austin, TX, US | — | 2026-12-04 |
 | **Resonetics** | [Manufacturing Engineering Intern](https://jobseveryhour.com/job/manufacturing-engineering-intern-resonetics/) | Hutchinson, MN, US | $22 - $28 an hour | 2026-12-04 |
@@ -216,7 +248,7 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Texas Instruments** | [Product/Test Engineer Intern - ATD](https://jobseveryhour.com/job/product-test-engineer-intern-atd-texas-instruments/) | Dallas, TX, United States | — | 2026-12-03 |
 | **Podium Automation** | [Software Engineer Intern (Summer 2027)](https://jobseveryhour.com/job/software-engineer-intern-summer-2027-podium-automation/) | New York City | — | 2026-12-03 |
 | **Podium Automation** | [Electrical Engineer Intern (Summer 2027)](https://jobseveryhour.com/job/electrical-engineer-intern-summer-2027-podium-automation/) | New York City | $30 - $35 an hour | 2026-12-03 |
-| **Motional** | [Machine Learning Intern, Perception (End-to-end)](https://jobseveryhour.com/job/machine-learning-intern-perception-end-to-end-motional/) | Singapore, Central, Singapore | — | 2026-12-03 |
+| **Motional** | [Machine Learning Intern, Perception(End-to-end, synthetic data, VLMs)](https://jobseveryhour.com/job/machine-learning-intern-perception-end-to-end-motional/) | Singapore, Central, Singapore | — | 2026-12-03 |
 | **General Dynamics Mission Systems** | [IT Project Management Intern](https://jobseveryhour.com/job/it-project-management-intern-general-dynamics-mission-systems/) | Scottsdale, AZ, US | — | 2026-12-03 |
 | **Waters** | [IT Intern - Project Analyst](https://jobseveryhour.com/job/it-intern-project-analyst-waters/) | United States | — | 2026-12-03 |
 | **Lennox International** | [Product Management Intern](https://jobseveryhour.com/job/product-management-intern-lennox-international/) | Columbia, SC, US | $22.50 - $25 an hour | 2026-12-03 |
@@ -270,8 +302,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **GFT** | [Intern - Roadway Engineering](https://jobseveryhour.com/job/intern-roadway-engineering-gft-4/) | Atlanta, GA, US | $22 - $30 an hour | 2026-12-02 |
 | **DiDi Global** | [CX Product Operations Intern](https://jobseveryhour.com/job/cx-product-operations-intern-didi-global/) | Sao Paulo, SP, BR | — | 2026-12-02 |
 | **Berkley** | [Data Science Intern](https://jobseveryhour.com/job/data-science-intern-berkley/) | Chesterfield, MO, US | — | 2026-12-02 |
-| **Wieland** | [Engineering Intern](https://jobseveryhour.com/job/engineering-intern-wieland-2/) | Pine Hall, NC, US | $25 an hour | 2026-12-02 |
-| **General Dynamics Mission Systems** | [Data Engineering and Analytics Intern](https://jobseveryhour.com/job/data-engineering-and-analytics-intern-general-dynamics-mission-systems/) | Scottsdale, AZ, US | — | 2026-12-02 |
 | **General Dynamics Mission Systems** | [Electrical Engineering Intern](https://jobseveryhour.com/job/electrical-engineering-intern-general-dynamics-mission-systems-2/) | Florham Park, NJ, US | — | 2026-12-02 |
 | **RAM Aerospace** | [Quality Engineering Intern](https://jobseveryhour.com/job/quality-engineering-intern-ram-aerospace/) | St. George, UT, USA | — | 2026-12-01 |
 | **Waites Sensor Technologies** | [Engineering Intern](https://jobseveryhour.com/job/engineering-intern-waites-sensor-technologies/) | Huntsville, AL, USA | — | 2026-12-01 |
@@ -280,36 +310,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Snorkel AI** | [Research Internship — RL](https://jobseveryhour.com/job/research-internship-rl-snorkel-ai/) | San Francisco, CA (Hybrid) | — | 2026-12-01 |
 | **IDEMIA** | [Information Technology Project Manager Internship](https://jobseveryhour.com/job/information-technology-project-manager-internship-idemia/) | Reston, US | $25 an hour | 2026-12-02 |
 | **IDEMIA** | [Business Operations and Leadership Internship](https://jobseveryhour.com/job/business-operations-and-leadership-internship-idemia-2/) | Eden Prairie, MN, US | $20 an hour | 2026-12-02 |
-| **IDEMIA** | [Software Engineer Internship - Summer 2027](https://jobseveryhour.com/job/software-engineer-internship-summer-2027-idemia/) | Reston, US | $25 an hour | 2026-12-02 |
-| **Suffolk** | [Construction Management Intern - San Francisco, CA](https://jobseveryhour.com/job/construction-management-intern-san-francisco-ca-suffolk/) | San Francisco, CA, US | — | 2026-12-02 |
-| **Environment for the Americas** | [Fish and Feathers Internship Program – On-site – Christiansted National Historic Site (CHRI), Salt River National Park and Ecological Preserve (SARI) & Buck Island Reef National Monument (BUIS)](https://jobseveryhour.com/job/fish-and-feathers-internship-program-on-site-christiansted-n-environment-for-the-americas/) | Christiansted, St. Croix, U.S. Virgin Islands | — |  |
-| **System1** | [Research Associate Intern](https://jobseveryhour.com/job/research-associate-intern-system1/) | New York or LA | $20 an hour | 2026-12-02 |
-| **Avondale** | [High School Automotive Technician Internship](https://jobseveryhour.com/job/high-school-automotive-technician-internship-avondale/) | Grapevine, TX, US | — | 2026-12-02 |
-| **Philadelphia Museum of Art** | [Graduate Conservation Intern](https://jobseveryhour.com/job/graduate-conservation-intern-philadelphia-museum-of-art/) | Philadelphia, PA | — | 2026-12-02 |
-| **Philadelphia Museum of Art** | [Graduate Conservation Summer Internship](https://jobseveryhour.com/job/graduate-conservation-summer-internship-philadelphia-museum-of-art/) | Philadelphia, PA | — | 2026-12-02 |
-| **Creative Spirit** | [Summer Intern Renewable Energy Infrastructure Debt - Voya](https://jobseveryhour.com/job/summer-intern-renewable-energy-infrastructure-debt-voya-creative-spirit/) | New York, United States | $23 an hour | 2026-12-02 |
-| **Astroscale** | [Flight Dynamics Internship](https://jobseveryhour.com/job/flight-dynamics-internship-astroscale/) | France, Toulouse | — | 2026-12-02 |
-| **Magnum ICC MX S.DE R.L.DE** | [Quality Assurance Intern](https://jobseveryhour.com/job/quality-assurance-intern-magnum-icc-mx-s-de-r-l-de/) | Unihome Malaysia Office | — | 2026-12-02 |
-| **Plug and Play Tech Center** | [Cybersecurity Intern](https://jobseveryhour.com/job/cybersecurity-intern-plug-and-play-tech-center/) | Valencia, Spain | — | 2026-12-02 |
-| **Re:Build Manufacturing** | [Mechanical Engineering Co-op (Summer-Fall 2027)](https://jobseveryhour.com/job/mechanical-engineering-co-op-summer-fall-2027-re-build-manufacturing/) | Rochester, NY | $25 - $30 an hour | 2026-12-01 |
-| **OpenSesame** | [AI Internship - Summer 2027](https://jobseveryhour.com/job/ai-internship-summer-2027-opensesame/) | Remote | $20 an hour | 2026-12-01 |
-| **Rocket Lab** | [RF Design Intern](https://jobseveryhour.com/job/rf-design-intern-rocket-lab/) | Long Beach, CA | $28 an hour | 2026-12-01 |
-| **Samsung Research America Internship** | [2027 Summer Intern, AI Algorithm Design for 6G Wireless Communication](https://jobseveryhour.com/job/2027-summer-intern-ai-algorithm-design-for-6g-wireless-commu-samsung-research-america-internship/) | 6105 Tennyson Pkwy, Suite 300, Plano TX 75024 | $44 - $59 an hour | 2026-12-01 |
-| **SMRT** | [Paid Mechanical Engineering Student Intern](https://jobseveryhour.com/job/paid-mechanical-engineering-student-intern-smrt/) | Portsmouth, NH, USA | $20 an hour | 2026-12-01 |
-| **SMRT** | [Paid Mechanical Engineering Student Intern](https://jobseveryhour.com/job/paid-mechanical-engineering-student-intern-smrt-2/) | Andover, MA, USA | $20 an hour | 2026-12-01 |
-| **SMRT** | [Paid Mechanical Engineering Student Intern](https://jobseveryhour.com/job/paid-mechanical-engineering-student-intern-smrt-3/) | Portland, ME, USA | $20 an hour | 2026-12-01 |
-| **SMRT** | [Paid Interior Design Student Intern](https://jobseveryhour.com/job/paid-interior-design-student-intern-smrt/) | Schenectady, NY, USA | $20 an hour | 2026-12-01 |
-| **SMRT** | [Paid Interior Design Student Intern](https://jobseveryhour.com/job/paid-interior-design-student-intern-smrt-2/) | Portland, ME, USA | $20 an hour | 2026-12-01 |
-| **SMRT** | [Paid Electrical Engineering Student Intern](https://jobseveryhour.com/job/paid-electrical-engineering-student-intern-smrt-2/) | Bangor, ME, USA | $20 an hour | 2026-12-01 |
-| **SMRT** | [Paid Electrical Engineering Student Intern](https://jobseveryhour.com/job/paid-electrical-engineering-student-intern-smrt/) | Schenectady, NY, USA | $20 an hour | 2026-12-01 |
-| **SMRT** | [Paid Interior Design Student Intern](https://jobseveryhour.com/job/paid-interior-design-student-intern-smrt-3/) | Andover, MA, USA | $20 an hour | 2026-12-01 |
-| **SMRT** | [Paid Civil/Structural Engineering Student Intern](https://jobseveryhour.com/job/paid-civil-structural-engineering-student-intern-smrt/) | Andover, MA, USA | $20 an hour | 2026-12-01 |
-| **SMRT** | [Paid Civil/Structural Engineering Student Intern](https://jobseveryhour.com/job/paid-civil-structural-engineering-student-intern-smrt-2/) | Portland, ME, USA | $20 an hour | 2026-12-01 |
-| **Formlabs** | [Business Systems Engineer Intern (Summer 2027)](https://jobseveryhour.com/job/business-systems-engineer-intern-summer-2027-formlabs/) | Somerville, MA | — | 2026-12-01 |
-| **Charles River Associates** | [Intern/Strategy Consulting (Life Sciences practice) - Summer 2027](https://jobseveryhour.com/job/intern-strategy-consulting-life-sciences-practice-summer-202-charles-river-associates/) | Zurich, Switzerland | — | 2026-12-01 |
-| **Anduril Industries** | [2027 Optical Engineer Intern](https://jobseveryhour.com/job/2027-optical-engineer-intern-anduril-industries/) | Boulder, Colorado, United States; Waltham, Massachusetts, United States | — | 2026-12-01 |
-| **Moloco** | [Machine Learning Engineer Intern (2027 Summer U.S.)](https://jobseveryhour.com/job/machine-learning-engineer-intern-2027-summer-u-s-moloco/) | Menlo Park, California, United States; Seattle, Washington, United States | $124K - $171K | 2026-12-01 |
-| **Moloco** | [Software Engineer Intern (2027 Summer U.S.)](https://jobseveryhour.com/job/software-engineer-intern-2027-summer-u-s-moloco/) | Menlo Park, California, United States; Seattle, Washington, United States | $99K - $160K | 2026-12-01 |
 
 ## More
 
