@@ -2,7 +2,7 @@
 
 Software engineering, AI and machine learning, data, cloud and DevOps, security, product and hardware internships at companies hiring now, for summer 2027 and earlier starts.
 
-**6,238 open right now · updated 2026-12-13.** The list below shows the 300 newest. Jobs come from
+**6,245 open right now · updated 2026-12-13.** The list below shows the 300 newest. Jobs come from
 [Jobs Every Hour](https://jobseveryhour.com/internships/), which reads employers' own career pages every hour and drops a job as soon as the employer closes it,
 so you do not apply to stale copies. Each link opens the job's page with the employer's own apply button.
 
@@ -53,7 +53,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Engineering Economics** | [Engineering Intern Summer 2027 - Mission Critical - Atlanta, GA](https://jobseveryhour.com/job/engineering-intern-summer-2027-mission-critical-engineering-economics-3/) | Atlanta, GA, USA | $25 an hour | 2026-12-10 |
 | **Skydio** | [Wireless Hardware Engineer Intern - Summer 2027](https://jobseveryhour.com/job/wireless-hardware-engineer-intern-summer-2027-skydio/) | San Mateo, California, United States | $47 an hour | 2026-12-11 |
 | **Skydio** | [Systems Engineering Intern](https://jobseveryhour.com/job/systems-engineering-intern-summer-2027-skydio/) | San Mateo, California, United States | $47 an hour | 2026-12-11 |
-| **Planet** | [Intern, Software Engineer - Enterprise AI](https://jobseveryhour.com/job/intern-software-engineer-enterprise-ai-planet/) | San Francisco, CA | — | 2026-12-10 |
 | **Shive Hattery** | [Internship - Electrical Engineering](https://jobseveryhour.com/job/internship-electrical-engineering-shive-hattery-2/) | Chicago, IL, USA | — | 2026-12-10 |
 | **Johnson Health Tech Companies** | [Mechanical Engineering Intern-Matrix Fitness](https://jobseveryhour.com/job/mechanical-engineering-intern-matrix-fitness-johnson-health-tech-companies/) | Cottage Grove, WI, USA | $25 - $30 an hour | 2026-12-10 |
 | **Lucid Motors** | [Intern, ADAS Product Benchmarking & Analytics, Summer 2027](https://jobseveryhour.com/job/intern-adas-product-benchmarking-analytics-summer-2027-lucid-motors/) | Newark, CA | — | 2026-12-10 |
@@ -64,6 +63,7 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Pheasants Forever** | [Conservation Interns](https://jobseveryhour.com/job/conservation-interns-pheasants-forever/) | Benson/Madison, Olivia/Redwood Falls/Sleepy Eye, Thief River Falls, Waite Park, Waseca, Worthington, MN | $17 - $19 an hour | 2026-12-11 |
 | **Optimum7** | [Paid Digital & AI Internship – Miami](https://jobseveryhour.com/job/paid-digital-ai-internship-miami-optimum7/) | Miami, Florida, United States | $15 an hour | 2026-12-11 |
 | **MSA Professional Services** | [Agricultural Engineering Intern](https://jobseveryhour.com/job/agricultural-engineering-intern-msa-professional-services/) | Marshfield, WI, US; Baraboo, WI, US; Appleton, WI, US; Madison, WI, US | $23 - $27 an hour | 2026-12-11 |
+| **Torch Technologies** | [Electrical Engineering Intern – Summer 2027 – Returning Interns Only](https://jobseveryhour.com/job/electrical-engineering-intern-summer-2027-returning-interns-torch-technologies/) | Huntsville, AL | — | 2026-12-11 |
 | **Dropbox** | [Global Collections Analyst Intern](https://jobseveryhour.com/job/global-collections-analyst-intern-dropbox/) | Remote - Ireland | — | 2026-12-10 |
 | **Waymo** | [2027 Summer Intern, MS/PhD, Vehicle Dynamics Modeling and Simulation](https://jobseveryhour.com/job/2027-summer-intern-ms-phd-vehicle-dynamics-modeling-and-simu-waymo/) | Mountain View, CA, USA | $70 an hour | 2026-12-10 |
 | **Samsung Research America Internship** | [2027 Summer Intern, Software Engineer, Knox Security](https://jobseveryhour.com/job/2027-summer-intern-software-engineer-knox-security-samsung-research-america-internship/) | 665 Clyde Avenue, Mountain View, CA, USA | $44 - $63 an hour | 2026-12-10 |
@@ -284,6 +284,7 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **VHB** | [Water Resources Intern – Summer 2027](https://jobseveryhour.com/job/water-resources-intern-summer-2027-vhb/) | Raleigh, NC, US | $19 - $30 an hour | 2026-12-07 |
 | **General Dynamics Ordnance & Tactical Systems** | [Intern, Technical Support (Engineering Intern)](https://jobseveryhour.com/job/intern-technical-support-engineering-intern-general-dynamics-ordnance-tactical-systems/) | Huntsville, AL, US | — | 2026-12-07 |
 | **Iridium Satellite** | [Data Engineering Internship – Summer 2027](https://jobseveryhour.com/job/data-engineering-internship-summer-2027-iridium-satellite/) | Chandler, AZ, US | $26 an hour | 2026-12-07 |
+| **Wonder** | [Process and Data Analysis Engineer Intern](https://jobseveryhour.com/job/process-and-data-analysis-engineer-intern-wonder/) | New York, NY | $36 an hour | 2026-12-07 |
 | **Canada Rocket** | [Engineering Student Internship, Mechanical (Spring 2027)](https://jobseveryhour.com/job/engineering-student-internship-mechanical-spring-2027-canada-rocket/) | Toronto, Canada | — | 2026-12-06 |
 | **Canada Rocket** | [Engineering Student Internship, Avionics (Spring 2027)](https://jobseveryhour.com/job/engineering-student-internship-avionics-spring-2027-canada-rocket/) | Toronto, Canada | — | 2026-12-06 |
 | **Keyrock** | [Quantitative Analyst Intern (Digital Assets Market Making - HFT) - Brussels](https://jobseveryhour.com/job/quantitative-analyst-intern-digital-assets-market-making-hft-keyrock/) | Brussels | — | 2026-12-06 |
@@ -309,7 +310,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **TRUSTEQ** | [Cybersecurity & AI Intern / Working Student (m/w/d)](https://jobseveryhour.com/job/cybersecurity-ai-intern-working-student-m-w-d-trusteq-2/) | München | — | 2026-12-04 |
 | **TRUSTEQ** | [AI Developer Intern (m/w/d)](https://jobseveryhour.com/job/ai-developer-intern-m-w-d-trusteq-2/) | München | — | 2026-12-04 |
 | **Rescale** | [Intern - Agentic AI Solutions](https://jobseveryhour.com/job/intern-agentic-ai-solutions-rescale/) | Remote (United States) | $42 an hour | 2026-12-04 |
-| **Rescale** | [Intern - HPC Engineer, Services](https://jobseveryhour.com/job/intern-hpc-engineer-services-rescale/) | Remote (United States) | — | 2026-12-04 |
 
 ## More
 
