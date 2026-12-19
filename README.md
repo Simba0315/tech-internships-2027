@@ -2,7 +2,7 @@
 
 Software engineering, AI and machine learning, data, cloud and DevOps, security, product and hardware internships at companies hiring now, for summer 2027 and earlier starts.
 
-**6,140 open right now · updated 2026-12-19.** The list below shows the 300 newest. Jobs come from
+**6,123 open right now · updated 2026-12-19.** The list below shows the 300 newest. Jobs come from
 [Jobs Every Hour](https://jobseveryhour.com/internships/), which reads employers' own career pages every hour and drops a job as soon as the employer closes it,
 so you do not apply to stale copies. Each link opens the job's page with the employer's own apply button.
 
@@ -18,17 +18,23 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Cloudflare** | [Intern Program Manager (12 month contract)](https://jobseveryhour.com/job/intern-program-manager-12-month-contract-cloudflare-2/) | Hybrid | — | 2026-12-18 |
 | **Cloudflare** | [Intern Program Manager (12 month contract)](https://jobseveryhour.com/job/intern-program-manager-12-month-contract-cloudflare/) | Hybrid | — | 2026-12-18 |
 | **Impulse Space** | [RF Test Engineering Intern (Summer 2027)](https://jobseveryhour.com/job/rf-test-engineering-intern-summer-2027-impulse-space/) | Redondo Beach, California | $32 an hour |  |
+| **OpusClip** | [Product Manager Intern](https://jobseveryhour.com/job/product-manager-intern-opusclip/) | Mountain View | $25 - $28 an hour | 2026-12-18 |
 | **Forward Networks** | [UI Engineer Intern](https://jobseveryhour.com/job/ui-engineer-intern-forward-networks/) | Santa Clara | $40 an hour | 2026-12-18 |
 | **Rubrik** | [Product Management Intern (Identity Resilience), Summer 2027](https://jobseveryhour.com/job/product-management-intern-identity-resilience-summer-2027-rubrik/) | Palo Alto, CA | $60 - $67 an hour | 2026-12-18 |
 | **Apex Technology** | [Software Engineering (FPGA) Internship (Summer 2027)](https://jobseveryhour.com/job/software-engineering-fpga-internship-summer-2027-apex-technology/) | Los Angeles | $45 an hour | 2026-12-18 |
 | **Ambiq Micro, Inc.** | [MCU Software Security Summer Intern](https://jobseveryhour.com/job/mcu-software-security-summer-intern-ambiq-micro-inc/) | Austin, Texas, United States | — | 2026-12-18 |
+| **Eulerity** | [Forward Deployed Engineer Intern](https://jobseveryhour.com/job/forward-deployed-engineer-intern-eulerity/) | New York, New York | $18 - $20 an hour | 2026-12-18 |
+| **Eulerity** | [AI-First Product Manager Intern](https://jobseveryhour.com/job/ai-first-product-manager-intern-eulerity/) | New York, New York | $18 - $20 an hour | 2026-12-18 |
 | **Rubrik** | [Software Engineering Intern, Summer 2027](https://jobseveryhour.com/job/software-engineering-intern-summer-2027-rubrik/) | Palo Alto, CA | $60 - $63 an hour | 2026-12-18 |
 | **Planet** | [Intern, RF Engineer](https://jobseveryhour.com/job/intern-rf-engineer-planet/) | San Francisco, CA | — | 2026-12-18 |
 | **Kira** | [AI Research Engineering Intern (Summer '27)](https://jobseveryhour.com/job/ai-research-engineering-intern-summer-27-kira/) | New York | — | 2026-12-18 |
 | **Tanium** | [AI Data Scientist Intern - Summer 2027](https://jobseveryhour.com/job/ai-data-scientist-intern-summer-2027-tanium/) | Durham, NC (Hybrid); Emeryville, CA (Hybrid) | $55 an hour | 2026-12-18 |
 | **Shield AI** | [2027 Summer Intern - Supplier Development Engineer - 6463](https://jobseveryhour.com/job/2027-summer-intern-supplier-development-engineer-6463-shield-ai-2/) | Dallas, TX, US | $35 - $75 an hour | 2026-12-18 |
+| **Verkada** | [Product Design Mechanical Engineer (Summer Co-op)](https://jobseveryhour.com/job/product-design-mechanical-engineer-summer-co-op-verkada/) | San Mateo, CA United States | $45 an hour | 2026-12-18 |
+| **Pacific Fusion** | [Summer 2027 Pulsed Power Engineering Internship](https://jobseveryhour.com/job/summer-2027-pulsed-power-engineering-internship-pacific-fusion/) | Los Lunas, NM | $30 - $48 an hour | 2026-12-18 |
 | **Shield AI** | [Summer 2027 - Flight Test Engineering Intern - 001](https://jobseveryhour.com/job/summer-2027-flight-test-engineering-intern-001-shield-ai/) | Dallas, TX, US | $35 - $65 an hour | 2026-12-18 |
 | **Lucid Motors** | [AME Intern - Powertrain](https://jobseveryhour.com/job/ame-intern-powertrain-lucid-motors/) | Phoenix, AZ | — | 2026-12-18 |
+| **Superhuman Platform Inc** | [Software Engineer, Intern, Summer 2027](https://jobseveryhour.com/job/software-engineer-intern-summer-2027-superhuman-platform-inc/) | Hub - Berlin | €2,750 a month | 2026-12-18 |
 | **Braze** | [Application Security Intern](https://jobseveryhour.com/job/application-security-intern-braze/) | New York City | $60 an hour | 2026-12-18 |
 | **GoFundMe** | [Infrastructure Security Intern (2027)](https://jobseveryhour.com/job/infrastructure-security-intern-2027-gofundme/) | San Francisco, CA | $35 an hour | 2026-12-18 |
 | **Bybit** | [Database Reliability Engineer Intern](https://jobseveryhour.com/job/database-reliability-engineer-intern-bybit/) | Abu Dhabi, UAE; Hong Kong SAR; Kuala Lumpur, Malaysia | — | 2026-12-18 |
@@ -304,12 +310,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Planet** | [Intern, Space Operations - Collection Planning](https://jobseveryhour.com/job/intern-space-operations-collection-planning-planet/) | San Francisco, CA | — | 2026-12-11 |
 | **Eulerity** | [Web Development Engineer Intern](https://jobseveryhour.com/job/web-development-engineer-intern-eulerity/) | New York, New York | $18 - $20 an hour | 2026-12-11 |
 | **ATOMS** | [MBA Technical Strategy and Operations Intern](https://jobseveryhour.com/job/mba-technical-strategy-and-operations-intern-atoms-3/) | San Francisco, CA | $56 an hour | 2026-12-11 |
-| **ATOMS** | [Manufacturing Intern](https://jobseveryhour.com/job/manufacturing-intern-atoms-2/) | San Francisco, CA | $50 an hour | 2026-12-11 |
-| **ATOMS** | [MBA Technical Strategy and Operations Intern](https://jobseveryhour.com/job/mba-technical-strategy-and-operations-intern-atoms-2/) | San Francisco, CA | $56 an hour | 2026-12-11 |
-| **apexanalytix** | [Application Developer Internship](https://jobseveryhour.com/job/application-developer-internship-apexanalytix/) | Greensboro, NC | — | 2026-12-11 |
-| **ATOMS** | [Electrical Engineering Intern](https://jobseveryhour.com/job/electrical-engineering-intern-atoms-2/) | San Francisco, CA | $50 an hour | 2026-12-11 |
-| **American Housing** | [Test Engineering Intern (Spring / Summer / Fall 2027)](https://jobseveryhour.com/job/test-engineering-intern-spring-summer-fall-2027-american-housing/) | Austin | — | 2026-12-11 |
-| **Formlabs** | [Industrial Design Intern (Summer 2027)](https://jobseveryhour.com/job/industrial-design-intern-summer-2027-formlabs/) | Somerville, MA | — | 2026-12-11 |
 
 ## More
 
