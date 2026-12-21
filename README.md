@@ -2,7 +2,7 @@
 
 Software engineering, AI and machine learning, data, cloud and DevOps, security, product and hardware internships at companies hiring now, for summer 2027 and earlier starts.
 
-**6,105 open right now · updated 2026-12-21.** The list below shows the 300 newest. Jobs come from
+**6,103 open right now · updated 2026-12-21.** The list below shows the 300 newest. Jobs come from
 [Jobs Every Hour](https://jobseveryhour.com/internships/), which reads employers' own career pages every hour and drops a job as soon as the employer closes it,
 so you do not apply to stale copies. Each link opens the job's page with the employer's own apply button.
 
@@ -10,6 +10,8 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 
 | Company | Role | Location | Pay | Posted |
 | --- | --- | --- | --- | --- |
+| **CloudSEK** | [Security Researcher - Intern](https://jobseveryhour.com/job/security-researcher-intern-cloudsek/) | Bengaluru, Karnataka, India | — | 2026-12-21 |
+| **87seconds** | [Digital Content Specialist Intern (Graphics Design)](https://jobseveryhour.com/job/digital-content-specialist-intern-graphics-design-87seconds/) | Makati, Metro Manila, Philippines · Remote | — |  |
 | **Moloco** | [Machine Learning Engineer Intern (3-month Internship)](https://jobseveryhour.com/job/machine-learning-engineer-intern-3-month-internship-moloco-2/) | Seoul, Korea | — | 2026-12-20 |
 | **Legacy Bank** | [Credit Analyst Intern](https://jobseveryhour.com/job/credit-analyst-intern-legacy-bank/) | Springdale, AR, USA | — | 2026-12-18 |
 | **Shive Hattery** | [Internship - Structural Engineering](https://jobseveryhour.com/job/internship-structural-engineering-shive-hattery/) | Iowa City, IA, USA | — | 2026-12-18 |
@@ -226,7 +228,7 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Roamless** | [QA Intern](https://jobseveryhour.com/job/qa-intern-roamless/) | Türkiye - Remote | — | 2026-12-15 |
 | **Fictiv** | [Associate TPM (Intern)](https://jobseveryhour.com/job/associate-tpm-intern-fictiv/) | Guangzhou, China Office | — | 2026-12-15 |
 | **Texas Instruments** | [2027 Facilities Engineering Intern (Mechanical/ Chemical/ Electrical Engineering)](https://jobseveryhour.com/job/2027-facilities-engineering-intern-mechanical-chemical-elect-texas-instruments/) | Wilayah Persekutuan Kuala Lumpur, Malaysia | — | 2026-12-15 |
-| **Bybit** | [Test Development Engineer Intern - Trading Engine](https://jobseveryhour.com/job/test-development-engineer-intern-trading-engine-bybit/) | Hong Kong SAR | — | 2026-12-15 |
+| **Bybit** | [Test Development Engineer Intern - Trading Engine](https://jobseveryhour.com/job/test-development-engineer-intern-trading-engine-bybit/) | Hong Kong SAR; Kuala Lumpur, Malaysia | — | 2026-12-15 |
 | **General Dynamics Mission Systems** | [Mechanical Engineering Intern](https://jobseveryhour.com/job/mechanical-engineering-intern-general-dynamics-mission-systems-6/) | Annapolis Junction, MD, US | — | 2026-12-15 |
 | **General Dynamics Mission Systems** | [Software Intern Engineer](https://jobseveryhour.com/job/software-intern-engineer-general-dynamics-mission-systems-2/) | Dedham, MA, US | $22 - $29 an hour | 2026-12-15 |
 | **GFT** | [Intern - Roadway Engineering](https://jobseveryhour.com/job/intern-roadway-engineering-gft-6/) | Baltimore, MD, US | $22 - $30 an hour | 2026-12-15 |
@@ -308,8 +310,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Rag & Bone** | [Spring 2027 Internship - Footwear Design](https://jobseveryhour.com/job/spring-2027-internship-footwear-design-rag-bone/) | New York, NY | — | 2026-12-14 |
 | **General Dynamics Ordnance & Tactical Systems** | [Intern, Technical Support (QA Engineer)](https://jobseveryhour.com/job/intern-technical-support-qa-engineer-general-dynamics-ordnance-tactical-systems-2/) | Lincoln, NE, US | — | 2026-12-14 |
 | **General Dynamics Ordnance & Tactical Systems** | [Intern, Technical Support (Test Engineering)](https://jobseveryhour.com/job/intern-technical-support-test-engineering-general-dynamics-ordnance-tactical-systems-2/) | Lincoln, NE, US | — | 2026-12-14 |
-| **Terrestrial Energy** | [Reactor Physics Intern (Nuclear Engineering)](https://jobseveryhour.com/job/reactor-physics-intern-nuclear-engineering-terrestrial-energy/) | Oakville, Ontario, Canada | — | 2026-12-14 |
-| **Terrestrial Energy** | [Civil Engineering Intern](https://jobseveryhour.com/job/civil-engineering-intern-terrestrial-energy/) | Oakville, Ontario, Canada | — | 2026-12-14 |
 
 ## More
 
