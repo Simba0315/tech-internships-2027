@@ -2,7 +2,7 @@
 
 Software engineering, AI and machine learning, data, cloud and DevOps, security, product and hardware internships at companies hiring now, for summer 2027 and earlier starts.
 
-**6,125 open right now · updated 2026-12-20.** The list below shows the 300 newest. Jobs come from
+**6,105 open right now · updated 2026-12-21.** The list below shows the 300 newest. Jobs come from
 [Jobs Every Hour](https://jobseveryhour.com/internships/), which reads employers' own career pages every hour and drops a job as soon as the employer closes it,
 so you do not apply to stale copies. Each link opens the job's page with the employer's own apply button.
 
@@ -10,6 +10,7 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 
 | Company | Role | Location | Pay | Posted |
 | --- | --- | --- | --- | --- |
+| **Moloco** | [Machine Learning Engineer Intern (3-month Internship)](https://jobseveryhour.com/job/machine-learning-engineer-intern-3-month-internship-moloco-2/) | Seoul, Korea | — | 2026-12-20 |
 | **Legacy Bank** | [Credit Analyst Intern](https://jobseveryhour.com/job/credit-analyst-intern-legacy-bank/) | Springdale, AR, USA | — | 2026-12-18 |
 | **Shive Hattery** | [Internship - Structural Engineering](https://jobseveryhour.com/job/internship-structural-engineering-shive-hattery/) | Iowa City, IA, USA | — | 2026-12-18 |
 | **Shive Hattery** | [Internship - Civil Engineering](https://jobseveryhour.com/job/internship-civil-engineering-shive-hattery-2/) | Ralston, NE, USA | — | 2026-12-18 |
@@ -309,7 +310,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **General Dynamics Ordnance & Tactical Systems** | [Intern, Technical Support (Test Engineering)](https://jobseveryhour.com/job/intern-technical-support-test-engineering-general-dynamics-ordnance-tactical-systems-2/) | Lincoln, NE, US | — | 2026-12-14 |
 | **Terrestrial Energy** | [Reactor Physics Intern (Nuclear Engineering)](https://jobseveryhour.com/job/reactor-physics-intern-nuclear-engineering-terrestrial-energy/) | Oakville, Ontario, Canada | — | 2026-12-14 |
 | **Terrestrial Energy** | [Civil Engineering Intern](https://jobseveryhour.com/job/civil-engineering-intern-terrestrial-energy/) | Oakville, Ontario, Canada | — | 2026-12-14 |
-| **Canada Rocket** | [Strategy & Operations MBA Intern (Summer 2027)](https://jobseveryhour.com/job/strategy-operations-mba-intern-summer-2027-canada-rocket/) | Toronto, Canada | — | 2026-12-13 |
 
 ## More
 
