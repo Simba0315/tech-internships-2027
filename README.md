@@ -2,7 +2,7 @@
 
 Software engineering, AI and machine learning, data, cloud and DevOps, security, product and hardware internships at companies hiring now, for summer 2027 and earlier starts.
 
-**6,045 open right now · updated 2026-12-22.** The list below shows the 300 newest. Jobs come from
+**6,033 open right now · updated 2026-12-23.** The list below shows the 300 newest. Jobs come from
 [Jobs Every Hour](https://jobseveryhour.com/internships/), which reads employers' own career pages every hour and drops a job as soon as the employer closes it,
 so you do not apply to stale copies. Each link opens the job's page with the employer's own apply button.
 
@@ -10,8 +10,17 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 
 | Company | Role | Location | Pay | Posted |
 | --- | --- | --- | --- | --- |
+| **Tenacious** | [IT Operations & Asset Management Intern](https://jobseveryhour.com/job/it-operations-asset-management-intern-tenacious/) | Saint Paul, MN, USA | — | 2026-12-22 |
+| **Waymo** | [2027 Summer Intern, MS/PhD, Machine Learning Intern](https://jobseveryhour.com/job/2027-summer-intern-ms-phd-machine-learning-intern-waymo/) | Mountain View, California | $70 an hour | 2026-12-22 |
+| **Cobot** | [Robotics Integration Engineering Intern](https://jobseveryhour.com/job/robotics-integration-engineering-intern-cobot/) | Santa Clara | $35 - $40 an hour | 2026-12-22 |
+| **Phoenix Contact** | [Facilities Engineering Intern - Summer 2027](https://jobseveryhour.com/job/facilities-engineering-intern-summer-2027-phoenix-contact/) | Middletown, Pennsylvania | — | 2026-12-22 |
+| **Phoenix Contact** | [Business Intelligence Intern - Summer 2027](https://jobseveryhour.com/job/business-intelligence-intern-summer-2027-phoenix-contact/) | Middletown, Pennsylvania | — | 2026-12-22 |
+| **SkyNRG** | [IT/OT Project Management Office Internship](https://jobseveryhour.com/job/it-ot-project-management-office-internship-skynrg/) | Amsterdam | — | 2026-12-22 |
+| **Texas Instruments** | [Field Applications Engineering Intern m/f/d - Stuttgart](https://jobseveryhour.com/job/field-applications-engineering-intern-m-f-d-stuttgart-texas-instruments/) | Stuttgart, Baden-Wuerttemberg, Germany | — | 2026-12-22 |
 | **Texas Instruments** | [Field Applications Engineering Intern](https://jobseveryhour.com/job/field-applications-engineering-intern-texas-instruments-6/) | Eindhoven, Netherlands | — | 2026-12-22 |
+| **Flagright** | [Product Operations Intern](https://jobseveryhour.com/job/product-operations-intern-flagright-com/) | London, UK | — | 2026-12-22 |
 | **Danaos Shipping** | [Internship in Danaos Shipping(Naval Architecture, Mechanical Engineering)](https://jobseveryhour.com/job/internship-in-danaos-shipping-naval-architecture-mechanical-danaos-shipping/) | Piraeus, Attica, Greece | — | 2026-12-22 |
+| **Granite State Manufacturing** | [Engineering Intern](https://jobseveryhour.com/job/engineering-intern-granite-state-manufacturing/) | Nashua, New Hampshire, United States | — | 2026-12-22 |
 | **Verkada** | [Hardware Engineer (Summer Co-Op 2027)](https://jobseveryhour.com/job/hardware-engineer-summer-co-op-2027-verkada/) | San Mateo, CA United States | $45 an hour | 2026-12-21 |
 | **TowerPinkster** | [Civil Design Intern](https://jobseveryhour.com/job/civil-design-intern-towerpinkster/) | Grand Rapids, MI, USA | — | 2026-12-21 |
 | **Motional** | [2027 Research Engineering Intern – PhD – Infrastructure (ML Evaluation)](https://jobseveryhour.com/job/2027-research-engineering-intern-phd-infrastructure-ml-evalu-motional/) | Boston, Massachusetts, United States; Pittsburgh, Pennsylvania, United States | — | 2026-12-21 |
@@ -41,7 +50,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **SetPoint Medical** | [Mechanical Engineering Internship/Co-Op](https://jobseveryhour.com/job/mechanical-engineering-internship-co-op-setpoint-medical/) | Valencia, CA, USA | $24 - $27 an hour | 2026-12-18 |
 | **SetPoint Medical** | [Software/Firmware Engineering Internship/Co-Op](https://jobseveryhour.com/job/software-firmware-engineering-internship-co-op-setpoint-medical/) | Valencia, CA, USA | $24 - $27 an hour | 2026-12-18 |
 | **SetPoint Medical** | [Electrical Engineering Internship/Co-Op](https://jobseveryhour.com/job/electrical-engineering-internship-co-op-setpoint-medical/) | Valencia, CA, USA | $24 - $27 an hour | 2026-12-18 |
-| **Legacy Bank** | [Credit Analyst Intern](https://jobseveryhour.com/job/credit-analyst-intern-legacy-bank/) | Springdale, AR, USA | — | 2026-12-18 |
 | **Shive-Hattery** | [Internship - Structural Engineering](https://jobseveryhour.com/job/internship-structural-engineering-shive-hattery/) | Iowa City, IA, USA | — | 2026-12-18 |
 | **Shive-Hattery** | [Internship - Civil Engineering](https://jobseveryhour.com/job/internship-civil-engineering-shive-hattery-2/) | Ralston, NE, USA | — | 2026-12-18 |
 | **Shive-Hattery** | [Internship - Electrical Engineering](https://jobseveryhour.com/job/internship-electrical-engineering-shive-hattery/) | West Des Moines, IA, USA | — | 2026-12-18 |
@@ -131,7 +139,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Control Risks** | [Project Operations Intern - Consulting Support](https://jobseveryhour.com/job/project-operations-intern-consulting-support-control-risks/) | Mexico City, Mexico City, Mexico | — | 2026-12-17 |
 | **Roth Capital Partners** | [Equity Research Intern](https://jobseveryhour.com/job/equity-research-intern-roth-capital-partners/) | Newport Beach, CA | — | 2026-12-17 |
 | **Galvion** | [Electrical Engineering Intern](https://jobseveryhour.com/job/electrical-engineering-intern-galvion/) | Montréal, Quebec, Canada | — | 2026-12-17 |
-| **Croft Production Systems** | [Engineering Intern](https://jobseveryhour.com/job/engineering-intern-croft-production-systems/) | Needville, Texas, United States | — | 2026-12-17 |
 | **Trilon** | [Survey Technician Intern](https://jobseveryhour.com/job/survey-technician-intern-trilon/) | Berlin, New Jersey | $24 - $27 an hour |  |
 | **Trilon** | [Transportation Engineering Intern](https://jobseveryhour.com/job/transportation-engineering-intern-trilon-2/) | Los Angeles, California | $24 - $26 an hour |  |
 | **Trilon** | [Transportation Engineering Intern](https://jobseveryhour.com/job/transportation-engineering-intern-trilon-3/) | Oakland, California | $24 - $26 an hour |  |
@@ -237,7 +244,7 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Instacart** | [Machine Learning PhD Intern, Economics](https://jobseveryhour.com/job/machine-learning-phd-intern-economics-instacart/) | United States - Remote | — | 2026-12-15 |
 | **Atalanta** | [Software Engineer Intern](https://jobseveryhour.com/job/software-engineer-intern-atalanta/) | Washington D.C. | $100K - $150K | 2026-12-15 |
 | **Atalanta** | [Forward Deployed Engineer Intern](https://jobseveryhour.com/job/forward-deployed-engineer-intern-atalanta-2/) | Washington D.C. | $100K - $150K | 2026-12-15 |
-| **Oscar Health** | [Technical Product Manager Intern](https://jobseveryhour.com/job/technical-product-manager-intern-oscar-health/) | New York, New York, United States | $52 an hour | 2026-12-15 |
+| **Oscar Health** | [Technical Product Manager Intern](https://jobseveryhour.com/job/technical-product-manager-intern-oscar-health/) | New York, New York, United States | $55 an hour | 2026-12-15 |
 | **Western Magnetics Company** | [Engineering Intern - Summer 2027](https://jobseveryhour.com/job/engineering-intern-summer-2027-westmag/) | South San Francisco | — | 2026-12-15 |
 | **Whisker** | [Machine Learning Engineering Intern](https://jobseveryhour.com/job/machine-learning-engineering-intern-whisker/) | Auburn Hills, MI, USA | — | 2026-12-15 |
 | **Re:Build Manufacturing** | [High School Intern – Welding & Fabrication](https://jobseveryhour.com/job/high-school-intern-welding-fabrication-re-build-manufacturing/) | Rochester, NY | $18 an hour | 2026-12-15 |
@@ -303,13 +310,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Anchor QEA** | [Internship - Environmental Sciences](https://jobseveryhour.com/job/internship-environmental-sciences-anchor-qea-2/) | Seattle, Washington, United States | $23 an hour | 2026-12-15 |
 | **Anchor QEA** | [Internship - Environmental Sciences](https://jobseveryhour.com/job/internship-environmental-sciences-anchor-qea-3/) | Camillus, New York, United States | $23 an hour | 2026-12-15 |
 | **Anchor QEA** | [Internship - Environmental Engineering](https://jobseveryhour.com/job/internship-environmental-engineering-anchor-qea-2/) | Seattle, Washington, United States | $23 an hour | 2026-12-15 |
-| **Anchor QEA** | [Internship - Environmental Sciences](https://jobseveryhour.com/job/internship-environmental-sciences-anchor-qea-4/) | New York, United States | $23 an hour | 2026-12-15 |
-| **Anchor QEA** | [Internship - Environmental Sciences](https://jobseveryhour.com/job/internship-environmental-sciences-anchor-qea-5/) | Portland, Oregon, United States | $23 an hour | 2026-12-15 |
-| **Anchor QEA** | [Internship - Environmental Sciences](https://jobseveryhour.com/job/internship-environmental-sciences-anchor-qea-6/) | Saratoga Springs, New York, United States | $23 an hour | 2026-12-15 |
-| **Vantage MedTech** | [Medical Device Electrical Engineer Intern (Summer 2027) - KS](https://jobseveryhour.com/job/medical-device-electrical-engineer-intern-summer-2027-ks-vantage-medtech/) | Olathe, KS | $25 an hour | 2026-12-15 |
-| **Vantage MedTech** | [Medical Device Systems/Mechanical Engineering Intern (Summer 2027) - NJ](https://jobseveryhour.com/job/medical-device-systems-mechanical-engineering-intern-summer-vantage-medtech/) | Lyndhurst, NJ | $25 an hour | 2026-12-15 |
-| **CSMC** | [Engineering Intern](https://jobseveryhour.com/job/engineering-intern-csmc/) | Waterloo, Ontario, Canada | — | 2026-12-15 |
-| **Bacon Farmer Workman** | [Civil Engineering Intern - Transportation](https://jobseveryhour.com/job/civil-engineering-intern-transportation-bacon-farmer-workman/) | Cape Girardeau, Missouri, United States | $20 - $22 an hour | 2026-12-15 |
 
 ## More
 
