@@ -2,7 +2,7 @@
 
 Software engineering, AI and machine learning, data, cloud and DevOps, security, product and hardware internships at companies hiring now, for summer 2027 and earlier starts.
 
-**6,033 open right now · updated 2026-12-23.** The list below shows the 300 newest. Jobs come from
+**6,040 open right now · updated 2026-12-23.** The list below shows the 300 newest. Jobs come from
 [Jobs Every Hour](https://jobseveryhour.com/internships/), which reads employers' own career pages every hour and drops a job as soon as the employer closes it,
 so you do not apply to stale copies. Each link opens the job's page with the employer's own apply button.
 
@@ -10,6 +10,13 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 
 | Company | Role | Location | Pay | Posted |
 | --- | --- | --- | --- | --- |
+| **Heron Power** | [Intern, Electronics Design Engineer, Spring 2028](https://jobseveryhour.com/job/intern-electronics-design-engineer-spring-2028-heron-power/) | Scotts Valley, CA | — | 2026-12-23 |
+| **Heron Power** | [Intern, Electronics Design Engineer, Fall 2027](https://jobseveryhour.com/job/intern-electronics-design-engineer-fall-2027-heron-power/) | Scotts Valley, CA | — | 2026-12-23 |
+| **U S Tsubaki Power Transmission** | [Intern, Engineering Co-Op Summer 2027 - (SDKY)](https://jobseveryhour.com/job/intern-engineering-co-op-summer-2027-sdky-u-s-tsubaki-power-transmission-2/) | Sandusky, OH, USA | — | 2026-12-22 |
+| **U S Tsubaki Power Transmission** | [Intern, Engineering Co-Op Fall 2027 - (SDKY)](https://jobseveryhour.com/job/intern-engineering-co-op-fall-2027-sdky-u-s-tsubaki-power-transmission-2/) | Sandusky, OH, USA | — | 2026-12-22 |
+| **U S Tsubaki Power Transmission** | [Intern, Engineering Co-Op Spring 2027 - (SDKY)](https://jobseveryhour.com/job/intern-engineering-co-op-spring-2027-sdky-u-s-tsubaki-power-transmission-2/) | Sandusky, OH, USA | — | 2026-12-22 |
+| **Astranis** | [Avionics Intern (Spring 2027)](https://jobseveryhour.com/job/avionics-intern-spring-2027-astranis/) | San Francisco | $29 an hour | 2026-12-22 |
+| **Hadrian Automation** | [Strategy & Operations Intern](https://jobseveryhour.com/job/strategy-operations-intern-hadrian-automation/) | Los Angeles, CA | — | 2026-12-22 |
 | **Tenacious** | [IT Operations & Asset Management Intern](https://jobseveryhour.com/job/it-operations-asset-management-intern-tenacious/) | Saint Paul, MN, USA | — | 2026-12-22 |
 | **Waymo** | [2027 Summer Intern, MS/PhD, Machine Learning Intern](https://jobseveryhour.com/job/2027-summer-intern-ms-phd-machine-learning-intern-waymo/) | Mountain View, California | $70 an hour | 2026-12-22 |
 | **Cobot** | [Robotics Integration Engineering Intern](https://jobseveryhour.com/job/robotics-integration-engineering-intern-cobot/) | Santa Clara | $35 - $40 an hour | 2026-12-22 |
@@ -21,6 +28,13 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Flagright** | [Product Operations Intern](https://jobseveryhour.com/job/product-operations-intern-flagright-com/) | London, UK | — | 2026-12-22 |
 | **Danaos Shipping** | [Internship in Danaos Shipping(Naval Architecture, Mechanical Engineering)](https://jobseveryhour.com/job/internship-in-danaos-shipping-naval-architecture-mechanical-danaos-shipping/) | Piraeus, Attica, Greece | — | 2026-12-22 |
 | **Granite State Manufacturing** | [Engineering Intern](https://jobseveryhour.com/job/engineering-intern-granite-state-manufacturing/) | Nashua, New Hampshire, United States | — | 2026-12-22 |
+| **MaRS Discovery District** | [Intern, IT & Software Engineering - Summer 2027](https://jobseveryhour.com/job/intern-it-software-engineering-summer-2027-mars-discovery-district/) | Toronto, Ontario, Canada | CA$22 - CA$26 an hour | 2026-12-22 |
+| **Palomar Products** | [Hardware Engineering Intern - Onsite](https://jobseveryhour.com/job/hardware-engineering-intern-onsite-palomar-products/) | Rancho Santa Margarita, CA | — | 2026-12-22 |
+| **Palomar Products** | [Systems Engineering Intern - Onsite](https://jobseveryhour.com/job/systems-engineering-intern-onsite-palomar-products/) | Rancho Santa Margarita, CA | — | 2026-12-22 |
+| **Encepta** | [Software Developer Co-op](https://jobseveryhour.com/job/software-developer-co-op-encepta/) | Burnaby, British Columbia, Canada | — | 2026-12-22 |
+| **Marketbridge** | [Business Analyst Intern](https://jobseveryhour.com/job/business-analyst-intern-marketbridge/) | Bethesda, MD | — |  |
+| **ENGEO** | [Geotechnical Engineering Intern](https://jobseveryhour.com/job/geotechnical-engineering-intern-engeo-3/) | Rocklin, CA, USA | $20 - $25 an hour | 2026-12-21 |
+| **ENGEO** | [Geotechnical Engineering Intern](https://jobseveryhour.com/job/geotechnical-engineering-intern-engeo-4/) | San Jose, CA, USA | $20 - $25 an hour | 2026-12-21 |
 | **Verkada** | [Hardware Engineer (Summer Co-Op 2027)](https://jobseveryhour.com/job/hardware-engineer-summer-co-op-2027-verkada/) | San Mateo, CA United States | $45 an hour | 2026-12-21 |
 | **TowerPinkster** | [Civil Design Intern](https://jobseveryhour.com/job/civil-design-intern-towerpinkster/) | Grand Rapids, MI, USA | — | 2026-12-21 |
 | **Motional** | [2027 Research Engineering Intern – PhD – Infrastructure (ML Evaluation)](https://jobseveryhour.com/job/2027-research-engineering-intern-phd-infrastructure-ml-evalu-motional/) | Boston, Massachusetts, United States; Pittsburgh, Pennsylvania, United States | — | 2026-12-21 |
@@ -160,7 +174,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Vertex US Distribution** | [Summer 2027 Intern, Statistical Programming (Remote)](https://jobseveryhour.com/job/summer-2027-intern-statistical-programming-remote-vertex-us-distribution/) | Boston, MA | $26 - $50 an hour | 2026-12-17 |
 | **Figure** | [Embedded Software Engineering Intern [Summer 2027]](https://jobseveryhour.com/job/embedded-software-engineering-intern-summer-2027-figure/) | San Jose, CA | $40 - $45 an hour | 2026-12-16 |
 | **Figure** | [Test Automation Intern [Summer 2027]](https://jobseveryhour.com/job/test-automation-intern-summer-2027-figure/) | San Jose, CA | $40 - $45 an hour | 2026-12-16 |
-| **Cowboy Space** | [Intern, Launch & Satellite 2027](https://jobseveryhour.com/job/intern-launch-satellite-2027-cowboyspace/) | Kent, Washington | — | 2026-12-16 |
 | **Figure** | [Developer Productivity Intern [Summer 2027]](https://jobseveryhour.com/job/developer-productivity-intern-summer-2027-figure/) | San Jose, CA | $40 - $45 an hour | 2026-12-16 |
 | **Instacart** | [Data Science PhD Intern](https://jobseveryhour.com/job/data-science-phd-intern-instacart/) | United States - Remote | — | 2026-12-16 |
 | **Planet** | [Intern, Machine Learning & AI](https://jobseveryhour.com/job/intern-machine-learning-ai-planet/) | San Francisco, CA | — | 2026-12-16 |
@@ -297,19 +310,6 @@ so you do not apply to stale copies. Each link opens the job's page with the emp
 | **Suffolk** | [Construction Management Intern - Los Angeles, CA](https://jobseveryhour.com/job/construction-management-intern-los-angeles-ca-suffolk/) | Los Angeles, CA, US | — | 2026-12-15 |
 | **Suffolk** | [Construction Management Intern - San Diego, CA](https://jobseveryhour.com/job/construction-management-intern-san-diego-ca-suffolk/) | San Diego, CA, US | — | 2026-12-15 |
 | **Suffolk** | [Construction Management Intern - Dallas, TX](https://jobseveryhour.com/job/construction-management-intern-dallas-tx-suffolk/) | Dallas, TX, US | — | 2026-12-15 |
-| **Suffolk** | [Construction Management Intern - West Palm Beach, FL](https://jobseveryhour.com/job/construction-management-intern-west-palm-beach-fl-suffolk/) | West Palm Beach, FL, US | — | 2026-12-15 |
-| **Civil & Environmental Consultants** | [Civil Engineering Co-Op/Intern -Summer 2027](https://jobseveryhour.com/job/civil-engineering-co-op-intern-summer-2027-civil-environmental-consultants/) | Columbus, OH, US | — | 2026-12-15 |
-| **Civil & Environmental Consultants** | [Water Resources Intern - Summer 2027](https://jobseveryhour.com/job/water-resources-intern-summer-2027-civil-environmental-consultants/) | Bridgeport, WV, US | — | 2026-12-15 |
-| **Civil & Environmental Consultants** | [Geotechnical Engineering Intern - Summer 2027](https://jobseveryhour.com/job/geotechnical-engineering-intern-summer-2027-civil-environmental-consultants-4/) | Bridgeport, WV, US | — | 2026-12-15 |
-| **Civil & Environmental Consultants** | [Civil Engineering Intern - Summer 2027](https://jobseveryhour.com/job/civil-engineering-intern-summer-2027-civil-environmental-consultants-14/) | Hurricane, WV, US | — | 2026-12-15 |
-| **Civil & Environmental Consultants** | [Transportation Engineering Intern - Summer 2027](https://jobseveryhour.com/job/transportation-engineering-intern-summer-2027-civil-environmental-consultants/) | Bridgeport, WV, US | — | 2026-12-15 |
-| **Iridium Satellite** | [Product Management Internship – Summer 2027](https://jobseveryhour.com/job/product-management-sales-marketing-internship-summer-2027-iridium-satellite/) | McLean, VA, US | $26 an hour | 2026-12-15 |
-| **Trilon** | [Transportation Engineering Intern](https://jobseveryhour.com/job/transportation-engineering-intern-trilon/) | Houston, Texas | $24 - $26 an hour |  |
-| **AST** | [Mechanical Engineer Intern](https://jobseveryhour.com/job/mechanical-engineer-intern-ast/) | Tacoma, WA | $22 - $25 an hour | 2026-12-15 |
-| **Anchor QEA** | [Internship - Environmental Sciences](https://jobseveryhour.com/job/internship-environmental-sciences-anchor-qea/) | Bellingham, Washington, United States | $23 an hour | 2026-12-15 |
-| **Anchor QEA** | [Internship - Environmental Sciences](https://jobseveryhour.com/job/internship-environmental-sciences-anchor-qea-2/) | Seattle, Washington, United States | $23 an hour | 2026-12-15 |
-| **Anchor QEA** | [Internship - Environmental Sciences](https://jobseveryhour.com/job/internship-environmental-sciences-anchor-qea-3/) | Camillus, New York, United States | $23 an hour | 2026-12-15 |
-| **Anchor QEA** | [Internship - Environmental Engineering](https://jobseveryhour.com/job/internship-environmental-engineering-anchor-qea-2/) | Seattle, Washington, United States | $23 an hour | 2026-12-15 |
 
 ## More
 
