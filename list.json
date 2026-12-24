@@ -1,6 +1,6 @@
 {
- "title": "Tech Internships 2026–2027 (updated daily)",
- "intro": "Software engineering, AI and machine learning, data, cloud and DevOps, security, product and hardware internships at companies hiring now, for summer 2027 and earlier starts.",
+ "title": "Summer 2027 Tech Internships (updated daily)",
+ "intro": "Tech internships and co-ops open right now, for summer 2027 and earlier starts: software engineering, AI and machine learning, data, security, product, hardware and engineering.",
  "feed": "https://jobseveryhour.com/api/v1/lists/tech-internships.json",
  "page": "https://jobseveryhour.com/internships/",
  "more": [
@@ -37,5 +37,91 @@
    "https://jobseveryhour.com/with-salary/"
   ]
  ],
- "repo": "Simba0315/tech-internships-2027"
+ "repo": "Simba0315/tech-internships-2027",
+ "fields": [
+  [
+   "Software engineering",
+   "software|swe\\b|full[- ]?stack|back[- ]?end|front[- ]?end|web dev|mobile|ios\\b|android|developer|programm|firmware|embedded|devops|cloud|platform engineer|test automation|\\bqa\\b"
+  ],
+  [
+   "AI, machine learning and data",
+   "machine learning|\\bml\\b|\\bai\\b|artificial intelligence|deep learning|data|analytics|computer vision|\\bnlp\\b|\\bllm\\b|research scien|applied scien|quant|reinforcement"
+  ],
+  [
+   "Security and IT",
+   "security|cyber|\\bit\\b|information (?:technology|systems)|network|systems? admin|help ?desk|infrastructure"
+  ],
+  [
+   "Product and design",
+   "product (?:manag|design|market|own)|\\bux\\b|\\bui\\b|\\bapm\\b|designer|product intern"
+  ],
+  [
+   "Hardware, electrical and chips",
+   "hardware|electr|asic|fpga|\\bvlsi\\b|silicon|semiconductor|chip|circuit|\\brf\\b|analog|photonic|optic|robot|controls?\\b|mechatron|avionic|power"
+  ],
+  [
+   "Mechanical, aerospace, civil and manufacturing",
+   "mechanic|aerospace|propuls|thermal|structur|civil|manufactur|industrial|process|materials?|quality|construction|field|project eng|chemical|environment|plant|production|engineer"
+  ]
+ ],
+ "rest": "Other tech internships",
+ "countries": [
+  [
+   "United States",
+   [
+    "United States"
+   ]
+  ],
+  [
+   "Canada",
+   [
+    "Canada"
+   ]
+  ],
+  [
+   "United Kingdom",
+   [
+    "United Kingdom"
+   ]
+  ],
+  [
+   "Europe",
+   [
+    "Germany",
+    "France",
+    "Ireland",
+    "Netherlands",
+    "Spain",
+    "Portugal",
+    "Poland",
+    "Sweden",
+    "Switzerland",
+    "Austria",
+    "Italy",
+    "Denmark",
+    "Norway",
+    "Finland",
+    "Belgium",
+    "Czechia",
+    "Romania",
+    "Ukraine",
+    "Estonia",
+    "Lithuania",
+    "Greece",
+    "Bulgaria",
+    "Hungary",
+    "Serbia",
+    "Latvia",
+    "Cyprus",
+    "Montenegro",
+    "Moldova"
+   ]
+  ],
+  [
+   "India",
+   [
+    "India"
+   ]
+  ]
+ ]
 }
