@@ -2,7 +2,7 @@
 
 Tech internships and co-ops open right now, for summer 2027 and earlier starts: software engineering, AI and machine learning, data, security, product, hardware and engineering.
 
-**6,026 open · 900 of the newest below · updated December 26, 2026**
+**6,024 open · 900 of the newest below · updated December 26, 2026**
 
 The jobs come from employers' own career pages, and a job drops off once its employer closes it. The role opens the full posting on
 [Jobs Every Hour](https://jobseveryhour.com/internships/); **Apply** goes to the employer's own page. Pay is shown where the employer states it.
@@ -13,18 +13,18 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 
 | Section | Jobs |
 | --- | --- |
-| [Software engineering: United States](#software-engineering-united-states) | 80 |
+| [Software engineering: United States](#software-engineering-united-states) | 78 |
 | [AI, machine learning and data: United States](#ai-machine-learning-and-data-united-states) | 94 |
 | [Security and IT: United States](#security-and-it-united-states) | 37 |
 | [Product and design: United States](#product-and-design-united-states) | 14 |
 | [Hardware, electrical and chips: United States](#hardware-electrical-and-chips-united-states) | 64 |
 | [Mechanical, aerospace, civil and manufacturing: United States](#mechanical-aerospace-civil-and-manufacturing-united-states) | 211 |
-| [Other tech internships: United States](#other-tech-internships-united-states) | 121 |
+| [Other tech internships: United States](#other-tech-internships-united-states) | 120 |
 | [Canada](#canada) | 36 |
 | [United Kingdom](#united-kingdom) | 15 |
 | [Europe](#europe) | 112 |
 | [India](#india) | 16 |
-| [Other countries](#other-countries) | 100 |
+| [Other countries](#other-countries) | 103 |
 
 ## Software engineering: United States
 
@@ -108,8 +108,6 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **Apex Technology** | [Software Engineer, Test Automation Internship (Summer 2027)](https://jobseveryhour.com/job/software-engineer-test-automation-internship-summer-2027-apex-technology/) | Los Angeles | $45 an hour | Nov 24 | <a href="https://jobs.ashbyhq.com/apex-technology-inc/2268adcb-a0f6-4e12-a206-8f99e048486d" rel="nofollow">Apply</a> |
 | **Aptima** | [Software Engineer Intern (Summer 2027)](https://jobseveryhour.com/job/software-engineer-intern-summer-2027-aptima/) | Fairborn, OH, USA | $23 - $25 an hour | Nov 24 | <a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/4689662" rel="nofollow">Apply</a> |
 | **SharkNinja** | [Summer 2027: Firmware Engineering Intern, Advanced Development (May to August)](https://jobseveryhour.com/job/summer-2027-firmware-engineering-intern-advanced-development-sharkninja/) | Needham, MA, United States | $27 - $34 an hour | Nov 23 | <a href="https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4721682006" rel="nofollow">Apply</a> |
-| **SharkNinja** | [Summer 2027: Software Development Test Engineering Co-op(May to August)](https://jobseveryhour.com/job/summer-2027-software-development-test-engineering-co-op-may-sharkninja/) | Needham, MA, United States | $30 - $36 an hour | Nov 23 | <a href="https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4725867006" rel="nofollow">Apply</a> |
-| **Illumio** | [AI-Based Scale & Performance Test Automation Intern](https://jobseveryhour.com/job/ai-based-scale-performance-test-automation-intern-illumio/) | Sunnyvale, California | $37 an hour | Nov 24 | <a href="https://jobs.ashbyhq.com/illumio/78a9e57d-c213-405b-9cf3-6e68109a4ce7" rel="nofollow">Apply</a> |
 
 [Back to the top](#contents)
 
@@ -692,7 +690,6 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **HR&A Advisors** | [2027 Summer Analyst Internship, Vital Places](https://jobseveryhour.com/job/2027-summer-analyst-internship-vital-places-hr-a-advisors/) | New York, NY | — | Nov 25 | <a href="https://hraadvisors.applytojob.com/apply/7fDnBYwIzt/2027-Summer-Analyst-Internship-Vital-Places" rel="nofollow">Apply</a> |
 | **Lightmatter** | [Design Verification, Intern Summer 2027](https://jobseveryhour.com/job/design-verification-intern-summer-2027-lightmatter-2/) | Boston, MA · and 1 more | — | Nov 24 | <a href="https://boards.greenhouse.io/lightmatter/jobs/5493962008?gh_jid=5493962008" rel="nofollow">Apply</a> |
 | **Lucid Motors** | [Intern, Automotive Interior Design, Summer 2027](https://jobseveryhour.com/job/intern-automotive-interior-design-summer-2027-lucid-motors/) | Newark, CA | — | Nov 23 | <a href="https://lucidmotors.com/careers/search/5290844007?gh_jid=5290844007" rel="nofollow">Apply</a> |
-| **Monarch Behavioral Health** | [Internship - Post Doctoral](https://jobseveryhour.com/job/internship-post-doctoral-monarch-behavioral-health/) | San Antonio, TX | — |  | <a href="https://monarchbehavioralhealth.applytojob.com/apply/wc4ZoKklcJ/Internship-Post-Doctoral" rel="nofollow">Apply</a> |
 
 [Back to the top](#contents)
 
@@ -982,6 +979,7 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **Micron Technology** | [Intern - HIG-HBM Product System Engineering](https://jobseveryhour.com/job/intern-hig-hbm-product-system-engineering-micron-technology/) | Fab 10A, Singapore | — | Dec 1 | <a href="https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---HIG-HBM-Product-System-Engineering_JR114602" rel="nofollow">Apply</a> |
 | **Micron Technology** | [Intern - Advanced Packaging Technology Design and Data Analysis](https://jobseveryhour.com/job/intern-advanced-packaging-technology-design-and-data-analysi-micron-technology/) | Fab 10A, Singapore | — | Dec 1 | <a href="https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---Advanced-Packaging-Technology-Design-and-Data-Analysis_JR118749" rel="nofollow">Apply</a> |
 | **Micron Technology** | [Intern - NAND Product Engineering](https://jobseveryhour.com/job/intern-nand-product-engineering-micron-technology/) | Penang, Malaysia - Grande | — | Dec 1 | <a href="https://micron.wd1.myworkdayjobs.com/External/job/Penang-Malaysia---Grande/Intern---NAND-Product-Engineering_JR118148" rel="nofollow">Apply</a> |
+| **Micron Technology** | [Intern - Advanced Packaging Technology Development Process Integration](https://jobseveryhour.com/job/intern-advanced-packaging-technology-development-process-int-micron-technology/) | Fab 10A, Singapore | — | Dec 1 | <a href="https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---Advanced-Packaging-Technology-Development-Process-Integration_JR118745" rel="nofollow">Apply</a> |
 | **Micron Technology** | [Intern - Change Management](https://jobseveryhour.com/job/intern-change-management-micron-technology/) | Fab 10N/X, Singapore | — | Dec 1 | <a href="https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---Change-Management_JR117402" rel="nofollow">Apply</a> |
 | **Codup** | [Business Analyst — Intern](https://jobseveryhour.com/job/business-analyst-intern-codup/) | Karachi, Pakistan | — | Dec 1 | <a href="https://codup.applytojob.com/apply/ihe5Hw8XLn/Business-Analyst-Intern" rel="nofollow">Apply</a> |
 | **NVIDIA** | [Physical Design Intern, VLSI - 2027](https://jobseveryhour.com/job/physical-design-intern-vlsi-2027-nvidia/) | Shanghai, China; Beijing, China | — | Dec 1 | <a href="https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Physical-Design-Intern--VLSI---2027_JR2025022-1" rel="nofollow">Apply</a> |
@@ -992,9 +990,11 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **Micron Technology** | [Intern - HIG HBM Product & System Engineering, Media Health Manufacturing](https://jobseveryhour.com/job/intern-hig-hbm-product-system-engineering-media-health-manuf-micron-technology/) | Fab 10A, Singapore | — | Nov 30 | <a href="https://micron.wd1.myworkdayjobs.com/External/job/Fab-10A-Singapore/Intern---HIG-HBM-Product---System-Engineering--Media-Health-Manufacturing_JR118471" rel="nofollow">Apply</a> |
 | **Micron Technology** | [Intern - Manufacturing Technician](https://jobseveryhour.com/job/intern-manufacturing-technician-micron-technology/) | Fab 10N/X, Singapore | — | Nov 30 | <a href="https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---Manufacturing-Technician_JR119126" rel="nofollow">Apply</a> |
 | **Micron Technology** | [Design Engineer - HBM Layout INTERN](https://jobseveryhour.com/job/design-engineer-hbm-layout-intern-micron-technology/) | Jalisco, Mexico | — | Nov 30 | <a href="https://micron.wd1.myworkdayjobs.com/External/job/Jalisco-Mexico/Design-Engineer---HBM-Layout-INTERN_JR113527" rel="nofollow">Apply</a> |
+| **Micron Technology** | [Engineer Intern - HBM Verification](https://jobseveryhour.com/job/engineer-intern-hbm-verification-micron-technology/) | Jalisco, Mexico | — | Nov 30 | <a href="https://micron.wd1.myworkdayjobs.com/External/job/Jalisco-Mexico/Engineer-Intern---HBM-Verification_JR116426" rel="nofollow">Apply</a> |
 | **Texas Instruments** | [Process Engineering Intern (Student)](https://jobseveryhour.com/job/process-engineering-intern-student-texas-instruments/) | Aguascalientes, Mexico | — | Nov 27 | <a href="https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25014841" rel="nofollow">Apply</a> |
 | **Micron Technology** | [Intern - Fab Support Tool Technician](https://jobseveryhour.com/job/intern-fab-support-tool-technician-micron-technology/) | Fab 10N/X, Singapore | — | Nov 27 | <a href="https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---Fab-Support-Tool-Technician_JR117899" rel="nofollow">Apply</a> |
 | **Micron Technology** | [Intern - Equipment Technician](https://jobseveryhour.com/job/intern-equipment-technician-micron-technology/) | Fab 10N/X, Singapore | — | Nov 27 | <a href="https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---Equipment-Technician_JR118165" rel="nofollow">Apply</a> |
+| **Micron Technology** | [Intern - FAC Mechanical](https://jobseveryhour.com/job/intern-fac-mechanical-micron-technology/) | Fab 10W, Singapore | — | Nov 27 | <a href="https://micron.wd1.myworkdayjobs.com/External/job/Fab-10W-Singapore/Intern---FAC-Mechanical_JR118315" rel="nofollow">Apply</a> |
 | **Micron Technology** | [Intern - SSD Equipment](https://jobseveryhour.com/job/intern-ssd-equipment-micron-technology/) | MSB, Singapore | — | Nov 27 | <a href="https://micron.wd1.myworkdayjobs.com/External/job/MSB-Singapore/Intern---SSD-Equipment_JR118904" rel="nofollow">Apply</a> |
 | **Procter & Gamble** | [Engineering Intern San Martín Obispo](https://jobseveryhour.com/job/engineering-intern-san-mart-n-obispo-procter-gamble/) | Cuautitlan Izcalli, Mexico | — | Nov 27 | <a href="https://pg.wd5.myworkdayjobs.com/1000/job/Cuautitlan-Izcalli/Engineering-Intern-San-Martn-Obispo_R000157246" rel="nofollow">Apply</a> |
 | **Procter & Gamble** | [Data Engineer Internship (m/f/x)](https://jobseveryhour.com/job/data-engineer-internship-m-f-x-procter-gamble-2/) | JIJONA PLANT | €1,200 a month | Nov 27 | <a href="https://pg.wd5.myworkdayjobs.com/1000/job/JIJONA-PLANT/Data-Engineer-Internship--m-f-x-_R000156073" rel="nofollow">Apply</a> |
