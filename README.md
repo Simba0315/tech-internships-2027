@@ -2,7 +2,7 @@
 
 Tech internships and co-ops open right now, for summer 2027 and earlier starts: software engineering, AI and machine learning, data, security, product, hardware and engineering.
 
-**6,027 open · 899 of the newest below · updated December 26, 2026**
+**6,026 open · 900 of the newest below · updated December 26, 2026**
 
 The jobs come from employers' own career pages, and a job drops off once its employer closes it. The role opens the full posting on
 [Jobs Every Hour](https://jobseveryhour.com/internships/); **Apply** goes to the employer's own page. Pay is shown where the employer states it.
@@ -13,12 +13,12 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 
 | Section | Jobs |
 | --- | --- |
-| [Software engineering: United States](#software-engineering-united-states) | 81 |
-| [AI, machine learning and data: United States](#ai-machine-learning-and-data-united-states) | 93 |
+| [Software engineering: United States](#software-engineering-united-states) | 80 |
+| [AI, machine learning and data: United States](#ai-machine-learning-and-data-united-states) | 94 |
 | [Security and IT: United States](#security-and-it-united-states) | 37 |
 | [Product and design: United States](#product-and-design-united-states) | 14 |
 | [Hardware, electrical and chips: United States](#hardware-electrical-and-chips-united-states) | 64 |
-| [Mechanical, aerospace, civil and manufacturing: United States](#mechanical-aerospace-civil-and-manufacturing-united-states) | 210 |
+| [Mechanical, aerospace, civil and manufacturing: United States](#mechanical-aerospace-civil-and-manufacturing-united-states) | 211 |
 | [Other tech internships: United States](#other-tech-internships-united-states) | 121 |
 | [Canada](#canada) | 36 |
 | [United Kingdom](#united-kingdom) | 15 |
@@ -110,7 +110,6 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **SharkNinja** | [Summer 2027: Firmware Engineering Intern, Advanced Development (May to August)](https://jobseveryhour.com/job/summer-2027-firmware-engineering-intern-advanced-development-sharkninja/) | Needham, MA, United States | $27 - $34 an hour | Nov 23 | <a href="https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4721682006" rel="nofollow">Apply</a> |
 | **SharkNinja** | [Summer 2027: Software Development Test Engineering Co-op(May to August)](https://jobseveryhour.com/job/summer-2027-software-development-test-engineering-co-op-may-sharkninja/) | Needham, MA, United States | $30 - $36 an hour | Nov 23 | <a href="https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4725867006" rel="nofollow">Apply</a> |
 | **Illumio** | [AI-Based Scale & Performance Test Automation Intern](https://jobseveryhour.com/job/ai-based-scale-performance-test-automation-intern-illumio/) | Sunnyvale, California | $37 an hour | Nov 24 | <a href="https://jobs.ashbyhq.com/illumio/78a9e57d-c213-405b-9cf3-6e68109a4ce7" rel="nofollow">Apply</a> |
-| **Black Cape** | [US Military Skillbridge Internship (Software Engineer)_Arlington, VA](https://jobseveryhour.com/job/us-military-skillbridge-internship-software-engineer-arlingt-black-cape/) | Arlington, VA | — |  | <a href="https://blackcape.applytojob.com/apply/7o6mmAYryt/US-Military-Skillbridge-Internship-Software-EngineerArlington-VA" rel="nofollow">Apply</a> |
 
 [Back to the top](#contents)
 
@@ -201,6 +200,7 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **HPE** | [HPC/AI System Admin HW/SW Service Engineer Intern](https://jobseveryhour.com/job/hpc-ai-system-admin-hw-sw-service-engineer-intern-hpe/) | Tennessee, United States | $35 - $41 an hour | Nov 30 | <a href="https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/All-Tennessee-United-States-of-America/HPC-AI-System-Admin-HW-SW-Service-Engineer-Intern_1213404" rel="nofollow">Apply</a> |
 | **Capital One** | [Current PhD - Data Science Internship - Summer 2027](https://jobseveryhour.com/job/current-phd-data-science-internship-summer-2027-capital-one/) | McLean, VA; Cambridge, MA; Chicago, IL | $176K - $176K | Nov 30 | <a href="https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Current-PhD---Data-Science-Internship---Summer-2027_R244287-1" rel="nofollow">Apply</a> |
 | **Capital One** | [Current Master's - Data Science Internship - Summer 2027](https://jobseveryhour.com/job/current-master-s-data-science-internship-summer-2027-capital-one/) | McLean, VA; Cambridge, MA; Chicago, IL | $147K - $147K | Nov 30 | <a href="https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Current-Master-s---Data-Science-Internship---Summer-2027_R244285-1" rel="nofollow">Apply</a> |
+| **NVIDIA** | [Hardware Applications Engineering Intern, Physical AI – Summer 2027](https://jobseveryhour.com/job/hardware-applications-engineering-intern-physical-ai-summer-nvidia/) | Santa Clara, CA | — | Nov 30 | <a href="https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Hardware-Applications-Engineering-Intern--Physical-AI---Summer-2027_JR2029120" rel="nofollow">Apply</a> |
 | **QuEra Computing** | [Internship – Data Management](https://jobseveryhour.com/job/internship-data-management-quera-computing-inc/) | Boston, MA, USA | — | Nov 25 | <a href="https://job-boards.greenhouse.io/queracomputinginc/jobs/5495029008" rel="nofollow">Apply</a> |
 | **Tombras** | [Data Science Intern](https://jobseveryhour.com/job/data-science-intern-tombras/) | Knoxville, TN | $18 an hour | Nov 25 | <a href="https://ats.rippling.com/tombrascareers/jobs/fe7d5efc-78ca-4e57-8f46-2b9a1c9e8cf9" rel="nofollow">Apply</a> |
 | **SambaNova** | [Machine Learning Engineer Intern](https://jobseveryhour.com/job/machine-learning-engineer-intern-sambanova/) | Austin, Texas, United States; San Jose, California, United States | — | Nov 25 | <a href="https://sambanova.ai/sambanova-available-positions/?gh_jid=6271395004" rel="nofollow">Apply</a> |
@@ -380,6 +380,7 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **Motional** | [2027 Research Engineering Intern – PhD – Actions (Motion Planning)](https://jobseveryhour.com/job/2027-research-engineering-intern-phd-actions-motion-planning-motional/) | Boston, Massachusetts, United States; Pittsburgh, Pennsylvania, United States | — | Dec 21 | <a href="https://motional.com/open-positions/?gh_jid=8240164003#/8240164003" rel="nofollow">Apply</a> |
 | **Motional** | [2027 Research Engineering Intern – PhD – Behaviors](https://jobseveryhour.com/job/2027-research-engineering-intern-phd-behaviors-motional/) | Boston, Massachusetts, United States; Pittsburgh, Pennsylvania, United States | — | Dec 21 | <a href="https://motional.com/open-positions/?gh_jid=8238532003#/8238532003" rel="nofollow">Apply</a> |
 | **EquipmentShare** | [Intern: Mechanical Design](https://jobseveryhour.com/job/intern-mechanical-design-equipmentshare-2/) | Columbia, MO · and 1 more | — | Dec 21 | <a href="https://www.equipmentshare.com/careers/openings/?gh_jid=8385820" rel="nofollow">Apply</a> |
+| **Vertex US Distribution** | [Spring 2027 Co-op, Project Management, Business Process Excellence - HR Transformation](https://jobseveryhour.com/job/spring-2027-co-op-business-process-excellence-hr-transformat-vertex-us-distribution/) | Boston, MA | $30 - $35 an hour | Dec 21 | <a href="https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Spring-2027-Co-op-Business-Process-Excellence--HR-Transformation_REQ-31104-1" rel="nofollow">Apply</a> |
 | **Emery Sapp & Sons** | [Mechanic Intern](https://jobseveryhour.com/job/mechanic-intern-emery-sapp-sons-2/) | Springdale, AR | — | Dec 21 | <a href="https://emerysapp.wd501.myworkdayjobs.com/ESS/job/Springdale-AR/Mechanic-Intern_JR3316" rel="nofollow">Apply</a> |
 | **GE HealthCare** | [Advanced Manufacturing Engineering Intern/Co-op](https://jobseveryhour.com/job/advanced-manufacturing-engineering-intern-co-op-ge-healthcare/) | Florence, SC 29501-7806 | — | Dec 21 | <a href="https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Florence-SC-USA/Advanced-Manufacturing-Engineering-Intern-Co-op_R4051481-1" rel="nofollow">Apply</a> |
 | **Baxter** | [Intern - Manufacturing](https://jobseveryhour.com/job/intern-manufacturing-baxter/) | Batesville, Indiana, United States of America | $26 an hour | Dec 21 | <a href="https://baxter.wd1.myworkdayjobs.com/baxter/job/Batesville-Indiana/Intern---Manufacturing_JR-215374-1" rel="nofollow">Apply</a> |
@@ -454,7 +455,7 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **Skydio** | [Camera Systems Engineering Intern - Summer 2027](https://jobseveryhour.com/job/camera-systems-engineering-intern-summer-2027-skydio/) | San Mateo, California, United States | $47 an hour | Dec 15 | <a href="https://jobs.ashbyhq.com/skydio/d0434556-f668-45f5-a20f-8cebc9565a52" rel="nofollow">Apply</a> |
 | **AST** | [Mechanical Engineer Intern](https://jobseveryhour.com/job/mechanical-engineer-intern-ast/) | Tacoma, WA | $22.50 - $25 an hour | Dec 15 | <a href="https://automatedsystemsoftacoma.applytojob.com/apply/Bc6XbOfgTW/Mechanical-Engineer-Intern" rel="nofollow">Apply</a> |
 | **Anchor QEA** | [Internship - Environmental Sciences](https://jobseveryhour.com/job/internship-environmental-sciences-anchor-qea/) | Bellingham, Washington, United States · and 5 more | $23 an hour | Dec 15 | <a href="https://anchorqea.bamboohr.com/careers/874" rel="nofollow">Apply</a> |
-| **Anchor QEA** | [Internship - Environmental Engineering](https://jobseveryhour.com/job/internship-environmental-engineering-anchor-qea/) | Irvine, California, United States · and 1 more | $23 an hour | Dec 15 | <a href="https://anchorqea.bamboohr.com/careers/879" rel="nofollow">Apply</a> |
+| **Anchor QEA** | [Internship - Environmental Engineering](https://jobseveryhour.com/job/internship-environmental-engineering-anchor-qea-2/) | Seattle, Washington, United States | $23 an hour | Dec 15 | <a href="https://anchorqea.bamboohr.com/careers/881" rel="nofollow">Apply</a> |
 | **Vantage MedTech** | [Medical Device Systems/Mechanical Engineering Intern (Summer 2027) - NJ](https://jobseveryhour.com/job/medical-device-systems-mechanical-engineering-intern-summer-vantage-medtech/) | Lyndhurst, NJ | $25 an hour | Dec 15 | <a href="https://vantagemedtech.applytojob.com/apply/5IxLZ3Rfyf/Medical-Device-SystemsMechanical-Engineering-Intern-Summer-2027-NJ" rel="nofollow">Apply</a> |
 | **Bacon Farmer Workman** | [Civil Engineering Intern - Transportation](https://jobseveryhour.com/job/civil-engineering-intern-transportation-bacon-farmer-workman/) | Cape Girardeau, Missouri, United States · and 1 more | $20 - $22 an hour | Dec 15 | <a href="https://bfweng.bamboohr.com/careers/292" rel="nofollow">Apply</a> |
 | **NREL** | [Undergraduate/Graduate Intern (year-round) –Chemical Engineering/Biomass conversion/Catalytic upgrading/Organic Chemistry](https://jobseveryhour.com/job/undergraduate-graduate-intern-year-round-chemical-engineerin-nrel-2/) | Golden, CO | $51K - $82K | Dec 15 | <a href="https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Undergraduate-Graduate-Intern--year-round---Chemical-Engineering-Biomass-conversion-Catalytic-upgrading-Organic-Chemistry_R14725" rel="nofollow">Apply</a> |
