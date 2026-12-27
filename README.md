@@ -2,7 +2,7 @@
 
 Tech internships and co-ops open right now, for summer 2027 and earlier starts: software engineering, AI and machine learning, data, security, product, hardware and engineering.
 
-**6,027 open · 900 of the newest below · updated December 27, 2026**
+**6,027 open · 901 of the newest below · updated December 27, 2026**
 
 The jobs come from employers' own career pages, and a job drops off once its employer closes it. The role opens the full posting on
 [Jobs Every Hour](https://jobseveryhour.com/internships/); **Apply** goes to the employer's own page. Pay is shown where the employer states it.
@@ -13,7 +13,7 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 
 | Section | Jobs |
 | --- | --- |
-| [Software engineering: United States](#software-engineering-united-states) | 77 |
+| [Software engineering: United States](#software-engineering-united-states) | 78 |
 | [AI, machine learning and data: United States](#ai-machine-learning-and-data-united-states) | 95 |
 | [Security and IT: United States](#security-and-it-united-states) | 37 |
 | [Product and design: United States](#product-and-design-united-states) | 14 |
@@ -107,6 +107,7 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **Lunar Outpost** | [DevOps Intern - Summer 2027](https://jobseveryhour.com/job/devops-intern-summer-2027-lunar-outpost/) | Golden, Colorado, United States | $24 an hour | Nov 25 | <a href="https://lunaroutpost.bamboohr.com/careers/420" rel="nofollow">Apply</a> |
 | **Apex Technology** | [Software Engineer, Test Automation Internship (Summer 2027)](https://jobseveryhour.com/job/software-engineer-test-automation-internship-summer-2027-apex-technology/) | Los Angeles | $45 an hour | Nov 24 | <a href="https://jobs.ashbyhq.com/apex-technology-inc/2268adcb-a0f6-4e12-a206-8f99e048486d" rel="nofollow">Apply</a> |
 | **Aptima** | [Software Engineer Intern (Summer 2027)](https://jobseveryhour.com/job/software-engineer-intern-summer-2027-aptima/) | Fairborn, OH, USA | $23 - $25 an hour | Nov 24 | <a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/4689662" rel="nofollow">Apply</a> |
+| **SharkNinja** | [Summer 2027: Firmware Engineering Intern, Advanced Development (May to August)](https://jobseveryhour.com/job/summer-2027-firmware-engineering-intern-advanced-development-sharkninja/) | Needham, MA, United States | $27 - $34 an hour | Nov 23 | <a href="https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4721682006" rel="nofollow">Apply</a> |
 
 [Back to the top](#contents)
 
@@ -357,7 +358,6 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **Shive-Hattery** | [Internship - Structural Engineering](https://jobseveryhour.com/job/internship-structural-engineering-shive-hattery/) | Iowa City, IA, USA | — | Dec 23 | <a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/4532695" rel="nofollow">Apply</a> |
 | **Overview Energy** | [Mechanical Engineering Intern](https://jobseveryhour.com/job/mechanical-engineering-intern-overview-energy/) | Ashburn, VA | $30 - $40 an hour | Dec 23 | <a href="https://jobs.ashbyhq.com/overviewenergy/15c4733e-c3ac-43c1-8cf6-d2442b67b0aa" rel="nofollow">Apply</a> |
 | **Samsung Research America Internship** | [2027 Summer Intern, Agentic Browser Research Engineer](https://jobseveryhour.com/job/2027-summer-intern-agentic-browser-research-engineer-samsung-research-america-internship/) | 665 Clyde Avenue, Mountain View, CA, USA | $44 - $63 an hour | Dec 23 | <a href="https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8994178002" rel="nofollow">Apply</a> |
-| **Trilon** | [Civil Engineering Intern](https://jobseveryhour.com/job/civil-engineering-intern-trilon-4/) | Cape may, New Jersey · and 1 more | $24 - $27 an hour |  | <a href="https://trilongroup.pinpointhq.com/en/postings/d41a9523-8d8c-42f8-a2d4-779475b17602" rel="nofollow">Apply</a> |
 | **Takeda** | [2027 Summer Internship Program: Reliability Engineering Intern](https://jobseveryhour.com/job/2027-summer-internship-program-reliability-engineering-inter-takeda-2/) | Drug Delivery, Round Lake, IL · and 1 more | $46 an hour | Dec 23 | <a href="https://takeda.wd502.myworkdayjobs.com/External/job/USA---IL---Round-Lake---Drug-Delivery/XMLNAME-2027-Summer-Internship-Program--Reliability-Engineering-Intern_R0193893" rel="nofollow">Apply</a> |
 | **Takeda** | [2027 Summer Internship Program: Process Engineer Intern](https://jobseveryhour.com/job/2027-summer-internship-program-process-engineer-intern-takeda/) | Brooklyn Park, MN | $46 an hour | Dec 23 | <a href="https://takeda.wd502.myworkdayjobs.com/External/job/Brooklyn-Park-MN/XMLNAME-2027-Summer-Internship-Program--Process-Engineer-Intern_R0194143" rel="nofollow">Apply</a> |
 | **Takeda** | [2027 Summer Internship Program: Manufacturing Sciences and Technology (MSAT) Intern](https://jobseveryhour.com/job/2027-summer-internship-program-manufacturing-sciences-and-te-takeda/) | Rancho Conejo, Thousand Oaks, CA | $46 an hour | Dec 23 | <a href="https://takeda.wd502.myworkdayjobs.com/External/job/USA---CA---Thousand-Oaks---Rancho-Conejo/XMLNAME-2027-Summer-Internship-Program--Manufacturing-Sciences-and-Technology--MSAT--Intern_R0194349" rel="nofollow">Apply</a> |
@@ -505,6 +505,7 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **Primera Engineers** | [Bridges/Structural Engineering Intern](https://jobseveryhour.com/job/bridges-structural-engineering-intern-primera-engineers/) | Chicago, IL, USA | — | Dec 7 | <a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/3563230" rel="nofollow">Apply</a> |
 | **Bacon Farmer Workman** | [Civil Engineering Intern - Transportation Structures](https://jobseveryhour.com/job/civil-engineering-intern-transportation-structures-bacon-farmer-workman/) | Lexington, Kentucky, United States · and 1 more | $20 - $22 an hour | Dec 8 | <a href="https://bfweng.bamboohr.com/careers/293" rel="nofollow">Apply</a> |
 | **Parspec** | [Application Engineer Intern](https://jobseveryhour.com/job/application-engineer-intern-parspec/) | Hybrid - San Mateo, California | — | Dec 7 | <a href="https://jobs.ashbyhq.com/parspec/afbe4cdd-4b98-43c0-a636-c286ae8f2244" rel="nofollow">Apply</a> |
+| **Trilon** | [Civil Engineering Intern](https://jobseveryhour.com/job/civil-engineering-intern-trilon-3/) | Camden, New Jersey | $24 - $27 an hour |  | <a href="https://trilongroup.pinpointhq.com/en/postings/baa62d6e-c3f0-4dc2-a427-d9ec7db0b8ae" rel="nofollow">Apply</a> |
 | **NREL** | [Graduate Intern (Year-Round) – Engineered Wood, Roll-to-Roll Processing, and Latex Report Writing – Chemist/Mechanical Engineer/Civil Engineer](https://jobseveryhour.com/job/graduate-intern-year-round-engineered-wood-roll-to-roll-proc-nrel/) | Golden, CO | $44K - $71K | Dec 7 | <a href="https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Intern--Year-Round----Engineered-Wood--Roll-to-Roll-Processing--and-Latex-Report-Writing---Chemist-Mechanical-Engineer-Civil-Engineer_R14650" rel="nofollow">Apply</a> |
 | **OCLC** | [Systems Engineer Intern](https://jobseveryhour.com/job/systems-engineer-intern-oclc/) | Dublin, OH / Hybrid | — | Dec 7 | <a href="https://wd1.myworkdaysite.com/recruiting/oclc/OCLC_Careers/job/Dublin-OH--Hybrid/Systems-Engineer-Intern_R0003990" rel="nofollow">Apply</a> |
 | **Nordson** | [Tooling Engineering Intern](https://jobseveryhour.com/job/tooling-engineering-intern-halkey-roberts/) | Loveland, CO | — | Dec 7 | <a href="https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/USA---Colorado---Loveland/Tooling-Engineering-Intern_REQ52725" rel="nofollow">Apply</a> |
