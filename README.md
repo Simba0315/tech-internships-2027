@@ -2,7 +2,7 @@
 
 Tech internships and co-ops open right now, for summer 2027 and earlier starts: software engineering, AI and machine learning, data, security, product, hardware and engineering.
 
-**6,008 open · 892 of the newest below · updated December 30, 2026**
+**6,007 open · 894 of the newest below · updated December 30, 2026**
 
 The jobs come from employers' own career pages, and a job drops off once its employer closes it. The role opens the full posting on
 [Jobs Every Hour](https://jobseveryhour.com/internships/); **Apply** goes to the employer's own page. Pay is shown where the employer states it.
@@ -14,17 +14,17 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | Section | Jobs |
 | --- | --- |
 | [Software engineering: United States](#software-engineering-united-states) | 75 |
-| [AI, machine learning and data: United States](#ai-machine-learning-and-data-united-states) | 96 |
+| [AI, machine learning and data: United States](#ai-machine-learning-and-data-united-states) | 97 |
 | [Security and IT: United States](#security-and-it-united-states) | 31 |
 | [Product and design: United States](#product-and-design-united-states) | 14 |
 | [Hardware, electrical and chips: United States](#hardware-electrical-and-chips-united-states) | 65 |
-| [Mechanical, aerospace, civil and manufacturing: United States](#mechanical-aerospace-civil-and-manufacturing-united-states) | 205 |
+| [Mechanical, aerospace, civil and manufacturing: United States](#mechanical-aerospace-civil-and-manufacturing-united-states) | 208 |
 | [Other tech internships: United States](#other-tech-internships-united-states) | 120 |
 | [Canada](#canada) | 35 |
 | [United Kingdom](#united-kingdom) | 15 |
-| [Europe](#europe) | 107 |
+| [Europe](#europe) | 103 |
 | [India](#india) | 14 |
-| [Other countries](#other-countries) | 115 |
+| [Other countries](#other-countries) | 117 |
 
 ## Software engineering: United States
 
@@ -114,6 +114,7 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | --- | --- | --- | --- | --- | --- |
 | **Engineers Gate** | [Quantitative Researcher Intern](https://jobseveryhour.com/job/quantitative-researcher-intern-engineers-gate/) | New York | $100K - $130K | Dec 29 | <a href="https://job-boards.greenhouse.io/engineersgate/jobs/8521152" rel="nofollow">Apply</a> |
 | **The Alexander Group** | [Associate Commercial Data Science Intern](https://jobseveryhour.com/job/associate-commercial-data-science-intern-the-alexander/) | New York, NY, USA | $30 an hour | Dec 28 | <a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/2165194" rel="nofollow">Apply</a> |
+| **SWD** | [Data Analytics/Business Intelligence Intern (Spring 2027)](https://jobseveryhour.com/job/data-analytics-business-intelligence-intern-spring-2027-swd/) | Addison, IL | $18 an hour | Dec 29 | <a href="https://swdinc.applytojob.com/apply/hbeJU2d74L/Data-AnalyticsBusiness-Intelligence-Intern-Spring-2027" rel="nofollow">Apply</a> |
 | **CLEAR** | [Conversational AI & Member Experience Intern](https://jobseveryhour.com/job/conversational-ai-member-experience-intern-clear/) | New York, New York, United States | $26 an hour | Dec 26 | <a href="https://job-boards.greenhouse.io/clear/jobs/8507036" rel="nofollow">Apply</a> |
 | **ConnectPrep** | [Data Analyst Internship](https://jobseveryhour.com/job/data-analyst-internship-connectprep-3/) | Washington, District of Columbia, United States · Remote | — | Dec 25 | <a href="https://apply.workable.com/j/620BFD5091" rel="nofollow">Apply</a> |
 | **Evolv Technologies** | [Applied Scientist Intern, CV & Sensor Fusion (Summer 27)](https://jobseveryhour.com/job/applied-scientist-intern-cv-sensor-fusion-summer-27-evolv-technologies/) | Waltham, Massachusetts, United States | $20 - $27 an hour | Dec 24 | <a href="https://apply.workable.com/j/D87892FB3B" rel="nofollow">Apply</a> |
@@ -215,9 +216,9 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 
 | Company | Role | Location | Pay | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| **Global Data Systems** | [IT Support Internship - Spring 2027](https://jobseveryhour.com/job/it-support-internship-spring-2027-global-data-systems/) | Lafayette, LA, USA | — | Dec 29 | <a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/4375101" rel="nofollow">Apply</a> |
 | **Samsung Research America Internship** | [2027 Summer Intern, Security Research Engineer (KNOX)](https://jobseveryhour.com/job/2027-summer-intern-security-research-engineer-knox-samsung-research-america-internship/) | 665 Clyde Avenue, Mountain View, CA, USA | $44 - $63 an hour | Dec 23 | <a href="https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8993554002" rel="nofollow">Apply</a> |
 | **Tenacious** | [IT Operations & Asset Management Intern](https://jobseveryhour.com/job/it-operations-asset-management-intern-tenacious/) | Saint Paul, MN, USA | — | Dec 22 | <a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/4751830" rel="nofollow">Apply</a> |
-| **Global Data Systems** | [IT Support Internship - Spring 2027](https://jobseveryhour.com/job/it-support-internship-spring-2027-global-data-systems/) | Lafayette, LA, USA | — | Dec 21 | <a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/4375101" rel="nofollow">Apply</a> |
 | **Motional** | [2027 Engineering Intern – MS/PhD – Infrastructure (Onboard Operating System)](https://jobseveryhour.com/job/2027-engineering-intern-ms-phd-infrastructure-onboard-operat-motional/) | Boston, Massachusetts, United States; Pittsburgh, Pennsylvania, United States | — | Dec 21 | <a href="https://motional.com/open-positions/?gh_jid=8240616003#/8240616003" rel="nofollow">Apply</a> |
 | **EquipmentShare** | [Intern: IT Project Coordinator](https://jobseveryhour.com/job/intern-it-project-coordinator-equipmentshare-2/) | Columbia, MO | — | Dec 21 | <a href="https://www.equipmentshare.com/careers/openings/?gh_jid=8463380" rel="nofollow">Apply</a> |
 | **Braze** | [Application Security Intern](https://jobseveryhour.com/job/application-security-intern-braze/) | New York City | $60 an hour | Dec 18 | <a href="https://job-boards.greenhouse.io/braze/jobs/8494675" rel="nofollow">Apply</a> |
@@ -320,7 +321,7 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **Skydio** | [Wireless Hardware Engineer Intern - Summer 2027](https://jobseveryhour.com/job/wireless-hardware-engineer-intern-summer-2027-skydio/) | San Mateo, California, United States | $47 an hour | Dec 11 | <a href="https://jobs.ashbyhq.com/skydio/1ac972b1-8094-4765-8869-63e1c4d50dea" rel="nofollow">Apply</a> |
 | **GE Aerospace** | [GE Aerospace Research - 2027 Internship: Power Controls & Systems](https://jobseveryhour.com/job/ge-aerospace-research-2027-internship-power-controls-systems-ge-aerospace/) | Niskayuna, New York, United States of America | $1,000 - $2,200 a week | Dec 11 | <a href="https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite/job/Niskayuna/GE-Aerospace-Research---2027-Internship---Power-Controls---Systems_R5044534-1" rel="nofollow">Apply</a> |
 | **GE Aerospace** | [GE Aerospace Research - 2027 Internship: Electric Machines and Systems](https://jobseveryhour.com/job/ge-aerospace-research-2027-internship-electric-machines-and-ge-aerospace/) | Niskayuna, New York, United States of America | $1,000 - $2,200 a week | Dec 11 | <a href="https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite/job/Niskayuna/GE-Aerospace-Research---2027-Internship---Electric-Machines-and-Systems_R5044049-1" rel="nofollow">Apply</a> |
-| **Hermeus** | [Avionics Manufacturing Engineering Intern - Spring 2027](https://jobseveryhour.com/job/avionics-manufacturing-engineering-intern-spring-2027-hermeus/) | Atlanta, GA | $30 - $35 an hour | Dec 10 | <a href="https://jobs.lever.co/hermeus/838b116b-4a15-4a9f-9f08-50f5d4d02246" rel="nofollow">Apply</a> |
+| **Hermeus** | [Avionics Manufacturing Engineering Intern - Summer 2027](https://jobseveryhour.com/job/avionics-manufacturing-engineering-intern-spring-2027-hermeus/) | Atlanta, GA | $30 - $35 an hour | Dec 10 | <a href="https://jobs.lever.co/hermeus/838b116b-4a15-4a9f-9f08-50f5d4d02246" rel="nofollow">Apply</a> |
 | **RTX** | [Electrical Components Engineer Intern (Summer 2027) (Onsite)](https://jobseveryhour.com/job/electrical-components-engineer-intern-summer-2027-onsite-rtx/) | tucson, Arizona, United States of America | $37K - $82K | Dec 10 | <a href="https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-AZ-TUCSON-M10--3360-E-Hemisphere-Loop--BLDG-M10/Electrical-Components-Engineer-Intern--Summer-2027---Onsite-_01888885" rel="nofollow">Apply</a> |
 | **McKinley Architecture and Engineering** | [Electrical Engineering Intern](https://jobseveryhour.com/job/electrical-engineering-intern-mckinley-architecture-and-engineering/) | Mars, PA, USA | — | Dec 9 | <a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/4548049" rel="nofollow">Apply</a> |
 | **Willow Glen Capital** | [Electrical Engineering Intern](https://jobseveryhour.com/job/electrical-engineering-intern-willow-glen-capital/) | Mars, PA, USA | — | Dec 9 | <a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/4548049" rel="nofollow">Apply</a> |
@@ -346,12 +347,16 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 
 | Company | Role | Location | Pay | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| **Lilac Solutions** | [Process Engineer Intern – Separation Technologies, Summer 2027](https://jobseveryhour.com/job/process-engineer-intern-separation-technologies-summer-2027-lilac-solutions/) | Berkeley, CA | $28 - $42 an hour | Dec 29 | <a href="https://ats.rippling.com/lilac-solutions/jobs/8d7d7543-274b-4530-b437-3c1412642cf7" rel="nofollow">Apply</a> |
 | **Trenton Systems** | [Engineering Intern - Spring 2027](https://jobseveryhour.com/job/engineering-intern-spring-2027-trenton-systems/) | Duluth, GA, USA | — | Dec 29 | <a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/4760199" rel="nofollow">Apply</a> |
 | **Vast** | [Construction and Facilities Intern](https://jobseveryhour.com/job/construction-and-facilities-intern-vast/) | Long Beach, California, United States | $30 - $35 an hour | Dec 29 | <a href="https://boards.greenhouse.io/vast/jobs/4725862006?gh_jid=4725862006" rel="nofollow">Apply</a> |
 | **Quantum Space** | [Propulsion Engineering Intern](https://jobseveryhour.com/job/propulsion-engineering-intern-quantum-space/) | Rockville, MD; Hawthorne, CA | $20 an hour | Dec 29 | <a href="https://job-boards.greenhouse.io/quantumspacellc/jobs/4571774009" rel="nofollow">Apply</a> |
 | **Atlanta Habitat for Humanity** | [Construction Administration Intern](https://jobseveryhour.com/job/construction-administration-intern-atlanta-habitat-for-humanity/) | Atlanta, GA, USA | — | Dec 29 | <a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/2716656" rel="nofollow">Apply</a> |
 | **Monteith Construction** | [Construction Operations Intern](https://jobseveryhour.com/job/construction-operations-intern-monteith-construction-7/) | Winston Salem, NC | $17.50 an hour | Dec 29 | <a href="https://ats.rippling.com/monteith/jobs/915830d6-65e7-4ecf-893f-76fb9b4ff31c" rel="nofollow">Apply</a> |
 | **Torch Technologies** | [Signal Injection Engineering Intern](https://jobseveryhour.com/job/signal-injection-engineering-intern-torch-technologies-4/) | Redstone Arsenal, AL · and 2 more | — | Dec 29 | <a href="https://starfish.wd501.myworkdayjobs.com/Careers/job/Redstone-Arsenal-AL/Signal-Injection-Engineering-Intern_R2348-1" rel="nofollow">Apply</a> |
+| **RAM Aerospace** | [Engineering Intern](https://jobseveryhour.com/job/engineering-intern-ram-aerospace/) | St. George, UT, USA | — | Dec 28 | <a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/4502680" rel="nofollow">Apply</a> |
+| **BCI Burke** | [Quality Engineering Intern](https://jobseveryhour.com/job/quality-engineering-intern-bci-burke/) | Fond Du Lac, WI, USA | $18 - $21 an hour | Dec 28 | <a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/4560910" rel="nofollow">Apply</a> |
+| **BCI Burke** | [Manufacturing Engineering Intern](https://jobseveryhour.com/job/manufacturing-engineering-intern-bci-burke/) | Fond du Lac, WI, USA | $18 - $21 an hour | Dec 28 | <a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/4561697" rel="nofollow">Apply</a> |
 | **Conagra Brands** | [Engineering Internship](https://jobseveryhour.com/job/engineering-internship-conagra-brands/) | Russellville, Arkansas, United States of America | $20 an hour | Dec 28 | <a href="https://conagrabrands.wd1.myworkdayjobs.com/Careers_US/job/Russellville-Arkansas/Engineering-Internship_Req-040859" rel="nofollow">Apply</a> |
 | **CLEAR** | [Engineering Intern](https://jobseveryhour.com/job/engineering-intern-clear/) | New York, NY, United States | $50 an hour | Dec 26 | <a href="https://job-boards.greenhouse.io/clear/jobs/8501848" rel="nofollow">Apply</a> |
 | **Shive-Hattery** | [Internship - Civil Engineering](https://jobseveryhour.com/job/internship-civil-engineering-shive-hattery/) | Bettendorf, IA, USA · and 1 more | — | Dec 23 | <a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/4485874" rel="nofollow">Apply</a> |
@@ -423,7 +428,6 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **POWERX** | [Field Service Technician Intern](https://jobseveryhour.com/job/field-service-technician-intern-powerx-6/) | Phoenix, Arizona · and 5 more | — | Dec 16 | <a href="https://job-boards.greenhouse.io/powerx/jobs/4555566009" rel="nofollow">Apply</a> |
 | **Olsson** | [Quality Assurance/Commissioning Student Internship](https://jobseveryhour.com/job/quality-assurance-commissioning-student-internship-olsson/) | Pampa, TX | — | Dec 16 | <a href="https://job-boards.greenhouse.io/olsson/jobs/5512567008" rel="nofollow">Apply</a> |
 | **ScorePlay** | [Forward Deployed Engineer - Internship (NYC)](https://jobseveryhour.com/job/deployment-engineer-intern-nyc-scoreplay/) | NYC | $3,500 a month | Dec 16 | <a href="https://jobs.ashbyhq.com/scoreplay/d05be21e-391a-4025-a2dd-d69a6bd603a0" rel="nofollow">Apply</a> |
-| **RAM Aerospace** | [Engineering Intern](https://jobseveryhour.com/job/engineering-intern-ram-aerospace/) | St. George, UT, USA | — | Dec 16 | <a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/4502680" rel="nofollow">Apply</a> |
 | **HUD** | [Research Engineer Intern (Summer 2027)](https://jobseveryhour.com/job/research-engineer-intern-summer-2027-hud/) | San Francisco | — | Dec 16 | <a href="https://jobs.ashbyhq.com/hud/5e86e5e2-6b0a-41fd-b186-631b267a9cb6" rel="nofollow">Apply</a> |
 | **HUD** | [GTM Engineer Intern (Summer 2027)](https://jobseveryhour.com/job/gtm-engineer-intern-summer-2027-hud/) | San Francisco | — | Dec 16 | <a href="https://jobs.ashbyhq.com/hud/85307abc-060e-4dd1-9b49-d5e018da2b70" rel="nofollow">Apply</a> |
 | **Westwood Professional Services** | [Site Design Engineering Intern](https://jobseveryhour.com/job/site-design-engineering-intern-westwood-professional-services-16/) | Baton Rouge, LA, USA · and 1 more | — | Dec 15 | <a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/4736455" rel="nofollow">Apply</a> |
@@ -558,6 +562,7 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 
 | Company | Role | Location | Pay | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| **Stowers Machinery** | [ThinkBIG Intern Technician 2027](https://jobseveryhour.com/job/thinkbig-intern-technician-2027-stowers-machinery/) | Knoxville, TN, USA · and 3 more | — | Dec 29 | <a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/4144646" rel="nofollow">Apply</a> |
 | **Four** | [Associate Solutions Architect Intern](https://jobseveryhour.com/job/associate-solutions-architect-intern-four/) | Herndon, Virginia, United States | $20 an hour | Dec 29 | <a href="https://fourinc.bamboohr.com/careers/144" rel="nofollow">Apply</a> |
 | **Environment for the Americas** | [Historically Black Colleges and Universities Internship Program, GIS Landscape Intern, Colonial National Historical Park](https://jobseveryhour.com/job/historically-black-colleges-and-universities-internship-prog-environment-for-the-americas/) | Yorktown, Virginia, United States | $720 a week |  | <a href="https://environmentamericas.hire.trakstar.com/jobs/fk0zgp3/" rel="nofollow">Apply</a> |
 | **Hiebing** | [Project Management Intern](https://jobseveryhour.com/job/project-management-intern-hiebing/) | Madison, WI | $15 an hour | Dec 28 | <a href="https://hiebing.applytojob.com/apply/NWYVq4hST7/Project-Management-Intern" rel="nofollow">Apply</a> |
@@ -570,7 +575,6 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **PURIS** | [Sustainability Intern](https://jobseveryhour.com/job/sustainability-intern-puris/) | Minneapolis, MN, USA | $20 an hour | Dec 22 | <a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746923" rel="nofollow">Apply</a> |
 | **Hadrian Automation** | [Strategy & Operations Intern](https://jobseveryhour.com/job/strategy-operations-intern-hadrian-automation/) | Los Angeles, CA | — | Dec 22 | <a href="https://jobs.ashbyhq.com/hadrian-automation/5925a75f-1022-4ea0-8564-9a5ebbbe9210" rel="nofollow">Apply</a> |
 | **Phoenix Contact** | [Business Intelligence Intern - Summer 2027](https://jobseveryhour.com/job/business-intelligence-intern-summer-2027-phoenix-contact/) | Middletown, Pennsylvania | — | Dec 22 | <a href="https://job-boards.greenhouse.io/phoenixcontact/jobs/8241709003" rel="nofollow">Apply</a> |
-| **Stowers Machinery** | [ThinkBIG Intern Technician 2027](https://jobseveryhour.com/job/thinkbig-intern-technician-2027-stowers-machinery/) | Knoxville, TN, USA · and 3 more | — | Dec 21 | <a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/4144646" rel="nofollow">Apply</a> |
 | **Marketbridge** | [Business Analyst Intern](https://jobseveryhour.com/job/business-analyst-intern-marketbridge/) | Bethesda, MD | — |  | <a href="https://marketbridge.applytojob.com/apply/mAjOlesFSJ/Business-Analyst-Intern" rel="nofollow">Apply</a> |
 | **Takeda** | [2027 U.S. Summer Internship Program: Global Product Protection Forensic Laboratory Intern](https://jobseveryhour.com/job/2027-u-s-summer-internship-program-global-product-protection-takeda/) | Lexington, MA | $46 an hour | Dec 22 | <a href="https://takeda.wd502.myworkdayjobs.com/External/job/Lexington-MA/XMLNAME-2027-US-Summer-Internship-Program--Global-Product-Protection-Forensic-Laboratory-Intern_R0193736" rel="nofollow">Apply</a> |
 | **Takeda** | [2027 Summer Internship Program: Global Regulatory Project Management & Strategic Planning (RPM&SP) Intern](https://jobseveryhour.com/job/2027-summer-internship-program-global-regulatory-project-man-takeda/) | Cambridge, MA | $46 an hour | Dec 22 | <a href="https://takeda.wd502.myworkdayjobs.com/External/job/Cambridge-MA/XMLNAME-2027-Summer-Internship-Program--Global-Regulatory-Project-Management---Strategic-Planning--RPM-SP--Intern_R0193745" rel="nofollow">Apply</a> |
@@ -750,7 +754,6 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | Company | Role | Location | Pay | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
 | **Teads** | [Join our Software Engineer Intern & Assistant Network](https://jobseveryhour.com/job/join-our-software-engineer-intern-assistant-network-teads/) | Montpellier, France | — | Dec 28 | <a href="https://job-boards.eu.greenhouse.io/teads1/jobs/5089557101" rel="nofollow">Apply</a> |
-| **Eneba** | [Software Engineer (paid internship)](https://jobseveryhour.com/job/software-engineer-paid-internship-eneba/) | Kaunas, Lithuania | — | Dec 28 | <a href="https://jobs.ashbyhq.com/eneba/7165fca1-a4a9-4dde-a4fd-2d2e2a7ada60" rel="nofollow">Apply</a> |
 | **Enpal** | [Intern Strategic Projects & Business Operations (w/m/d)](https://jobseveryhour.com/job/intern-strategic-projects-business-operations-w-m-d-enpal/) | Berlin | — | Dec 28 | <a href="https://jobs.ashbyhq.com/enpal/e7d9a177-94a9-41c3-8cf9-384759d54a80" rel="nofollow">Apply</a> |
 | **Snowflake** | [Software Engineer Intern - Warsaw Security](https://jobseveryhour.com/job/software-engineer-intern-warsaw-security-snowflake/) | PL-Warsaw-Lixa C | — | Dec 24 | <a href="https://jobs.ashbyhq.com/snowflake/896c7fd4-7eb4-4d61-95f5-4b9d07502f52" rel="nofollow">Apply</a> |
 | **Mistral AI** | [Applied Scientist (Internship), EMEA](https://jobseveryhour.com/job/applied-scientist-internship-emea-mistral-ai/) | Paris | — | Dec 23 | <a href="https://jobs.ashbyhq.com/mistral.ai/c8beaf12-675c-4b63-a07c-8bad9260c08c" rel="nofollow">Apply</a> |
@@ -853,9 +856,6 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 | **Audi Formula Racing** | [Intern Steering Technical Development](https://jobseveryhour.com/job/intern-steering-technical-development-audi-formula-racing/) | Neuburg an der Donau, Germany | — | Nov 24 | <a href="https://audi-formula-racing.jobs.personio.de/job/2904117?language=en" rel="nofollow">Apply</a> |
 | **Momenta Europe** | [Intern Software Road Test (m/f/d)](https://jobseveryhour.com/job/intern-software-road-test-m-f-d-momenta-europe-2/) | München; Böblingen, Germany | — | Nov 24 | <a href="https://momenta-europe-gmbh.jobs.personio.de/job/2903220?language=en" rel="nofollow">Apply</a> |
 | **Momenta Europe** | [Project Management Intern – Autonomous Driving](https://jobseveryhour.com/job/project-management-intern-autonomous-driving-momenta-europe/) | Böblingen, Germany | — | Nov 24 | <a href="https://momenta-europe-gmbh.jobs.personio.de/job/2903133?language=en" rel="nofollow">Apply</a> |
-| **Mistral AI** | [AI Scientist - Agentic Engineering - AI4Engineering - (Internship, Masters or PhD)](https://jobseveryhour.com/job/ai-scientist-agentic-engineering-ai4engineering-internship-m-mistral-ai/) | Paris | — | Nov 24 | <a href="https://jobs.ashbyhq.com/mistral.ai/f2443351-6105-44fb-8024-f31b9ba60d0b" rel="nofollow">Apply</a> |
-| **Mistral AI** | [AI Scientist - Physics Models (Internship, Masters or Phd)](https://jobseveryhour.com/job/ai-scientist-physics-models-internship-masters-or-phd-mistral-ai/) | Paris | — | Nov 24 | <a href="https://jobs.ashbyhq.com/mistral.ai/36f5f453-92c1-4f55-ac2a-bcfad5ffe2d2" rel="nofollow">Apply</a> |
-| **Prior Labs** | [Research Scientist Intern (PhD) - Cohort '27](https://jobseveryhour.com/job/research-scientist-intern-phd-cohort-27-prior-labs/) | Berlin | — | Nov 24 | <a href="https://jobs.ashbyhq.com/prior-labs/4c1e34d6-b5b9-4b17-94a0-22dc838af20f" rel="nofollow">Apply</a> |
 
 [Back to the top](#contents)
 
@@ -884,6 +884,8 @@ The jobs come from employers' own career pages, and a job drops off once its emp
 
 | Company | Role | Location | Pay | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| **Astera Labs** | [Physical Design AMS Engineer (Intern)](https://jobseveryhour.com/job/physical-design-ams-engineer-intern-astera-labs/) | Singapore | — | Dec 29 | <a href="https://job-boards.greenhouse.io/asteralabs/jobs/4767405005" rel="nofollow">Apply</a> |
+| **Astera Labs** | [Analog/Mixed Signal Design Engineer (Intern)](https://jobseveryhour.com/job/analog-mixed-signal-design-engineer-intern-astera-labs/) | Singapore | — | Dec 29 | <a href="https://job-boards.greenhouse.io/asteralabs/jobs/4767404005" rel="nofollow">Apply</a> |
 | **Astera Labs** | [Layout Engineer Intern](https://jobseveryhour.com/job/layout-engineer-intern-astera-labs/) | Singapore | — | Dec 29 | <a href="https://job-boards.greenhouse.io/asteralabs/jobs/4767403005" rel="nofollow">Apply</a> |
 | **Glydways** | [Autonomy Software Engineering Intern](https://jobseveryhour.com/job/autonomy-software-engineering-intern-glydways/) | Remote | — | Dec 29 | <a href="https://job-boards.greenhouse.io/glydways/jobs/5340331007" rel="nofollow">Apply</a> |
 | **Braze** | [Marketing Data & Analytics Intern, LATAM](https://jobseveryhour.com/job/marketing-data-analytics-intern-latam-braze/) | São Paulo | — | Dec 29 | <a href="https://job-boards.greenhouse.io/braze/jobs/8506837" rel="nofollow">Apply</a> |
